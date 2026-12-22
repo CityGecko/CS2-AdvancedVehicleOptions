@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 - first release (not published yet)
+## 1.0.0 - 2026-12-22, first release
 
 The vehicle editor known from Cities: Skylines, written new for Cities: Skylines II. For game version 1.7.
 
