@@ -1,0 +1,89 @@
+﻿<Publish>
+	<!--Id must be set in order to update existed mod. it is not required for publishing mod for the first time-->
+	<ModId Value="" />
+	<!--Name of the mod to display to players-->
+	<DisplayName Value="Advanced Vehicle Options evo" />
+	<!--Short description of the mod-->
+	<ShortDescription Value="Change speed, capacity, colours and spawning of every vehicle" />
+	<!--Long description of the mod. Single line or multi line. Supports minimal markdown subset-->
+	<!--LongDescription Value="Advanced Vehicle Options evo - the AVO vehicle editor for Cities: Skylines II." /-->
+	<LongDescription>
+Change how the vehicles of your city drive, what they carry, what they look like and which of them appear. The vehicle editor known from Cities: Skylines, written new for Cities: Skylines II. It covers the vehicles of the game, of DLCs and of mods, from the bicycle to the cargo ship.
+
+What you can change
+- Driving: maximum speed, acceleration, braking and turning.
+- Capacity: passengers, cargo, garbage, mail and more, depending on the vehicle.
+- Spawning: switch a vehicle off, or set how often a private car is chosen.
+- Colours: edit, copy or remove colour sets. Public transport can keep its own colour instead of the line colour.
+- Trucks: which goods they carry.
+- Suspension, size class, road wear, noise and air pollution.
+- Trains, trams, subways and buses: the values of the engine are passed on to its carriages or trailers. This can be switched off.
+
+How it works
+- Open the window with the AVO button at the top left (or in the game's "Universal Mods" menu, see options) or with Shift+Alt+O.
+- Choose a vehicle in the list and change its values. Driving values work at once. Spawning is for new vehicles; "Remove driving" and "Remove parked" clear the old ones.
+- Or click a vehicle in the city and choose "Show in AVO" in its info panel.
+- "Show next in the city" takes the camera to the next vehicle of this type.
+- Keys while the mouse is over the window: arrow up and down walk through the list, Space switches spawning, Delete empties the search field.
+- Changed vehicles have a yellow dot. "Default values" brings back the original values.
+
+Manage values
+- Use your changes for all cities, or for this city only. Values of a city are saved with the city.
+- Export your changes to a file and import them again. AVO makes a backup before it replaces your values.
+- Realistic values: realistic maximum speeds with calmer acceleration and braking. A bigger challenge, cars drive about a quarter slower on average.
+- Workshop mod vehicles at game standard: vehicles from mods get at most the driving values of the game's own vehicles of the same kind. No more cars with 450 km/h.
+
+Vehicles from mods
+- They are in the list like all others. "ParadoxMods" below the name opens the page of the mod in the game.
+- Option "Normalize all workshop vehicles": all of them start with the game's standard, new ones too. On by default; switched off, the mods' own values return.
+- A broken preview picture is replaced by an icon of the game.
+
+FAQ
+- Do I lose my city without the mod? No. The city loads without AVO, and all vehicles have the game's own values again.
+- Why does "Show next in the city" skip a parked car? Cars in garages and vehicles in depots are not drawn by the game. AVO shows how many there are.
+- I switched a car off and still see it. It stays until its owner no longer needs it. "Remove driving" and "Remove parked" remove it right away.
+- Does it work with other mods that change vehicle values? Two mods that change the same value get in each other's way. Use only one of them for it.
+- Can I choose the vehicles of a single building? No, the values belong to the vehicle type and count everywhere.
+
+Languages
+23 languages. English and German are checked by the author, the others are machine translated. Corrections are welcome.
+
+Source code: GitHub, GNU General Public License v3 or later. No code of other mods is used.
+
+AI Disclaimer: With release of Advanced Vehicle Options evo 1.0.0, parts of this mod have been co-authored by Anthropic Claude. All commits are reviewed, confirmed and tested by myself on my own machine/in my local environment. The preview image and the icons of the passenger, subway and tram cars were drawn with Microsoft Copilot and adjusted with the help of Anthropic Claude.
+	</LongDescription>
+	<!--Thumbnail-->
+	<Thumbnail Value="Properties/Thumbnail.png" />
+	<!--Screenshot, can be set multiple times-->
+	<Screenshot Value="../Artwork/Screenshots/01-overview.jpg" />
+	<Screenshot Value="../Artwork/Screenshots/02-all-vehicles.jpg" />
+	<Screenshot Value="../Artwork/Screenshots/03-small-window.jpg" />
+	<Screenshot Value="../Artwork/Screenshots/04-colours.jpg" />
+	<Screenshot Value="../Artwork/Screenshots/05-manage-values.jpg" />
+	<Screenshot Value="../Artwork/Screenshots/06-options.jpg" />
+	<!--Tag, can be set multiple times-->
+	<Tag Value="" />
+	<!--Link to the forum post where the mod can be discussed-->
+	<ForumLink Value="" />
+	<!--Version of the mod-->
+	<ModVersion Value="1.0.0" />
+	<!--Recommended version of the base game to use the mod-->
+	<GameVersion Value="1.7.*" />
+	<!--Dependency for the mod, can be set multiple times-->
+	<Dependency Id="" />
+	<!--Required DLC, can be set multiple times. Supported values are "Landmark Buildings", "San Fransisco Set", "Beach Properties", "Urban Promenades", "Modern Architecture"-->
+	<RequiredDLC Value="" />
+	<!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
+	<ChangeLog>
+First release.
+- Edit speed, acceleration, braking, turning, capacity, spawning, colours, goods, suspension, size class, road wear, noise and air pollution of every vehicle.
+- Values for all cities or for one city only, export and import, automatic backups.
+- Built in: realistic values, and workshop vehicles at the game's standard.
+- "Show next in the city", "Show in AVO" in the info panel, a small window and keys for the list.
+- 23 languages.
+
+AI Disclaimer: With release of Advanced Vehicle Options evo 1.0.0, parts of this mod have been co-authored by Anthropic Claude. All commits are reviewed, confirmed and tested by myself on my own machine/in my local environment. The preview image and the icons of the passenger, subway and tram cars were drawn with Microsoft Copilot and adjusted with the help of Anthropic Claude.
+	</ChangeLog>
+	<!--External link, can be set multiple times. supported types are "discord", "github", "youtube", "twitch", "twitter", "x", "paypal", "patreon", "buymeacoffee", "kofi", "crowdin", "gitlab", "gofundme", "bluesky"-->
+	<ExternalLink Type="github" Url="https://github.com/CityGecko/CS2-AdvancedVehicleOptions" />
+</Publish>

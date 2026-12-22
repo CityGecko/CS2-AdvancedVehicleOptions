@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+Library/
+node_modules/
+UI/build/
+Artwork/icon-vorlagen/
+docs/PLAN.md
+docs/*.xlsx

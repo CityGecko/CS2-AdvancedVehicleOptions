@@ -1,0 +1,14 @@
+# Crowdin configuration for Advanced Vehicle Options evo (Cities: Skylines II).
+# Shares the Crowdin project of Advanced Vehicle Options (Cities: Skylines) with an own source file.
+# Source: English texts in AdvancedVehicleOptions/Translations/en-EN.csv ("KEY","text","context" per line).
+# Translations: one file per language, same format, named by the Crowdin locale code (de-DE.csv, zh-CN.csv, ...).
+# The mod maps them to the game's languages at runtime (zh-CN -> zh-HANS, zh-TW -> zh-HANT, pt-PT -> pt-BR ...).
+# Placeholders {0}, {1} ... must stay in the translation.
+files:
+  - source: /AdvancedVehicleOptions/Translations/en-EN.csv
+    translation: /AdvancedVehicleOptions/Translations/%locale%.csv
+    dest: /CS2 - Advanced Vehicle Options evo/en-EN.csv
+    scheme: "identifier,source_or_translation,context"
+    first_line_contains_header: false
+    skip_untranslated_strings: true
+    update_option: update_as_unapproved

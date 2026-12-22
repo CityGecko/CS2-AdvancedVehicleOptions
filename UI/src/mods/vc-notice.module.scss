@@ -1,0 +1,50 @@
+// Compatibility warning (vc-notice.tsx): title centred in two lines, text left-aligned.
+
+.title {
+    text-align: center;
+}
+
+.mods {
+    margin-top: 6rem;
+    font-size: 0.75em;
+    opacity: 0.85;
+}
+
+.body {
+    text-align: left;
+}
+
+.paragraph {
+    margin-bottom: 14rem;
+
+    &:last-child {
+        margin-bottom: 0;
+    }
+}
+
+.bullet {
+    padding-left: 16rem;
+}
+
+// Gap above a bullet list, like between paragraphs.
+.listStart {
+    margin-top: 14rem;
+}
+
+// OK button in the middle (the game's message box puts it there too). The footer around it may be a block, a flex
+// row or a flex column, so the button row centres itself in all three.
+.buttons {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-self: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+// Fixed width like the game's OK button, so it does not stretch to one side.
+.okButton {
+    flex: 0 0 auto;
+    min-width: 150rem;
+    width: 200rem;
+}
