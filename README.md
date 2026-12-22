@@ -7,6 +7,8 @@ Change how the vehicles of your city drive, what they carry, what they look like
 Same idea and layout as [Advanced Vehicle Options](https://github.com/CityGecko/CS-AdvancedVehicleOptions) for
 Cities: Skylines, written new for Cities: Skylines II.
 
+The spiritual successor of Advanced Vehicle Options for Cities: Skylines. Many thanks to SamsamTS for the idea and the original AVO, which now lives on in Cities: Skylines II.
+
 Download: [Paradox Mods](https://mods.paradoxplaza.com/mods/173476/Windows)
 
 ## What you can change
