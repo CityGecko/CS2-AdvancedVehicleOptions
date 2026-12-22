@@ -7,6 +7,8 @@ Change how the vehicles of your city drive, what they carry, what they look like
 Same idea and layout as [Advanced Vehicle Options](https://github.com/CityGecko/CS-AdvancedVehicleOptions) for
 Cities: Skylines, written new for Cities: Skylines II.
 
+Download: [Paradox Mods](https://mods.paradoxplaza.com/mods/173476/Windows)
+
 ## What you can change
 - **Driving:** maximum speed, acceleration, braking, turning
 - **Properties:** capacity, spawn probability of private cars, size class, goods of trucks

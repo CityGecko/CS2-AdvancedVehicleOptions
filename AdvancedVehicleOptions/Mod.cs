@@ -20,7 +20,7 @@ namespace AdvancedVehicleOptions
         public const string GitHubUrl = "https://github.com/CityGecko/CS2-AdvancedVehicleOptions";
 
         /// <summary>Number of the mod's page on Paradox Mods (also ModId in PublishConfiguration.xml). Empty until the first release.</summary>
-        public static readonly string ParadoxModsId = string.Empty;
+        public static readonly string ParadoxModsId = "173476";
 
         /// <summary>Like 0.3.0, set in the project file.</summary>
         public static string Version => typeof(Mod).Assembly.GetName().Version.ToString(3);
