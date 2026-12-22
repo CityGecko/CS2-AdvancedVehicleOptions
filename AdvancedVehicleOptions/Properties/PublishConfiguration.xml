@@ -46,6 +46,7 @@ FAQ
 - Can I choose the vehicles of a single building? No, the values belong to the vehicle type and count everywhere.
 
 Languages
+
 23 languages. English and German are checked by the author, the others are machine translated. Corrections are welcome.
 
 Source code: GitHub, GNU General Public License v3 or later. No code of other mods is used.
@@ -55,6 +56,7 @@ AI Disclaimer: With release of Advanced Vehicle Options evo 1.0.0, parts of this
 	<!--Thumbnail-->
 	<Thumbnail Value="Properties/Thumbnail.png" />
 	<!--Screenshot, can be set multiple times-->
+	<Screenshot Value="../Artwork/Screenshots/00-preview.jpg" />
 	<Screenshot Value="../Artwork/Screenshots/01-overview.jpg" />
 	<Screenshot Value="../Artwork/Screenshots/02-all-vehicles.jpg" />
 	<Screenshot Value="../Artwork/Screenshots/03-small-window.jpg" />

@@ -22,4 +22,7 @@ Made from `avo-evo-preview-original.webp` in three steps:
 
 `icon-vorlagen/` (local only, ignored by git): icons taken from the game as drawing templates. They belong to the game and must not be published.
 
-`Screenshots/`: the screenshots for Paradox Mods (1920 × 1200, captions added by the author in Paint.net), in the order shown there. PublishConfiguration.xml points to them.
+`Screenshots/`: the screenshots for Paradox Mods (1920 × 1200, captions added by the author in Paint.net), in the order shown there. PublishConfiguration.xml points to them. `00-preview.jpg` is the preview image made wide for the first place:
+
+    python -I make-wide.py ../AdvancedVehicleOptions/Properties/Thumbnail.png Screenshots/00-preview.jpg
+
