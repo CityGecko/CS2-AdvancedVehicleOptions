@@ -74,6 +74,8 @@ AI Disclaimer: With release of Advanced Vehicle Options evo 1.0.0, parts of this
 	<Screenshot Value="../Artwork/Screenshots/06-options.jpg" />
 	<!--Tag, can be set multiple times-->
 	<Tag Value="Code Mod" />
+	<!--Link to the forum post where the mod can be discussed-->
+	<ForumLink Value="https://forum.paradoxplaza.com/forum/threads/advanced-vehicle-options-evo-support.1956394/" />
 	<!--Version of the mod-->
 	<ModVersion Value="1.0.0" />
 	<!--Recommended version of the base game to use the mod-->
