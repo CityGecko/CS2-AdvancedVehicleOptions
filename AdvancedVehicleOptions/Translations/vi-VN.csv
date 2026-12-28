@@ -201,7 +201,7 @@ Ví dụ: trên đường có biển {0}, ô tô chạy tới {1} trong game.
 "IMPORT_MISSING","{0} trong số đó không có trong trò chơi của bạn (thiếu DLC hoặc asset). Giá trị của chúng được giữ lại để dùng sau."
 "DELETE_FILE","Xóa tệp"
 "IMPORT","Nhập cài đặt"
-"REALISTIC_HINT","Để thử thách hơn: tốc độ tối đa thực tế, tăng tốc và phanh êm hơn. Ô tô chạy chậm hơn trung bình khoảng một phần tư."
+"REALISTIC_HINT","Để thử thách hơn: tăng tốc và phanh êm hơn, cùng tốc độ tối đa thực tế ở những nơi game nhanh hơn thực tế (xe đạp, xe điện, tàu điện ngầm, tàu hàng, tàu thủy). Ô tô chạy chậm hơn trung bình khoảng một phần tám."
 "REALISTIC_KEEPS","Chỉ ba giá trị này bị thay. Các thay đổi khác của bạn (sức chứa, màu sắc, xuất hiện ...) vẫn giữ nguyên."
 "REALISTIC_BACKUP","Một bản sao lưu được tạo trước."
 "REALISTIC_APPLY","Áp dụng giá trị thực tế"

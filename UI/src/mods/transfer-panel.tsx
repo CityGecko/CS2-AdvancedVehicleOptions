@@ -269,7 +269,7 @@ const RealisticContent = (props: { f: ExportContent; backup: boolean }) => {
                 <div className={styles.grow}>
                     <div className={styles.headerName}>{t("REALISTIC", "Realistic values")}</div>
                     <div className={styles.itemSub}>
-                        {t("REALISTIC_HINT", "For a bigger challenge: realistic max speed, calmer acceleration and braking. Cars drive about a quarter slower on average.")}
+                        {t("REALISTIC_HINT", "For a bigger challenge: calmer acceleration and braking, and realistic max speeds where the game is faster than reality (bicycles, trams, subways, cargo trains, ships). Cars drive about an eighth slower on average.")}
                     </div>
                 </div>
             </div>

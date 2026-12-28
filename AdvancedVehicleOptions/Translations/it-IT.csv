@@ -201,7 +201,7 @@ Per vedere le velocità come sui cartelli, seleziona ""Velocità come sui cartel
 "IMPORT_MISSING","{0} di questi non sono nel tuo gioco (manca un DLC o un asset). I loro valori vengono conservati per dopo."
 "DELETE_FILE","Elimina file"
 "IMPORT","Importa impostazioni"
-"REALISTIC_HINT","Per una sfida maggiore: velocità massima realistica, accelerazione e frenata più dolci. Le auto viaggiano in media circa un quarto più lente."
+"REALISTIC_HINT","Per una sfida maggiore: accelerazione e frenata più dolci, e velocità massime realistiche dove il gioco è più veloce della realtà (biciclette, tram, metropolitane, treni merci, navi). Le auto viaggiano in media circa un ottavo più lente."
 "REALISTIC_KEEPS","Vengono sostituiti solo questi tre valori. Le altre tue modifiche (capacità, colori, comparsa ...) restano."
 "REALISTIC_BACKUP","Prima viene creato un backup."
 "REALISTIC_APPLY","Applica valori realistici"

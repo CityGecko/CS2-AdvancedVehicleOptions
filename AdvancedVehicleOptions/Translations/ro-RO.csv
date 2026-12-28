@@ -201,7 +201,7 @@ Pentru a vedea vitezele ca pe indicatoare, bifează „Viteze ca pe indicatoare�
 "IMPORT_MISSING","{0} dintre ele nu sunt în jocul tău (lipsește un DLC sau un asset). Valorile lor se păstrează pentru mai târziu."
 "DELETE_FILE","Șterge fișierul"
 "IMPORT","Importă setările"
-"REALISTIC_HINT","Pentru o provocare mai mare: viteză maximă realistă, accelerare și frânare mai domoale. Mașinile merg în medie cu aproximativ un sfert mai încet."
+"REALISTIC_HINT","Pentru o provocare mai mare: accelerare și frânare mai domoale și viteze maxime realiste acolo unde jocul e mai rapid decât realitatea (biciclete, tramvaie, metrouri, trenuri de marfă, nave). Mașinile merg în medie cu aproximativ o optime mai încet."
 "REALISTIC_KEEPS","Se înlocuiesc doar aceste trei valori. Celelalte modificări ale tale (capacitate, culori, apariție ...) rămân."
 "REALISTIC_BACKUP","Mai întâi se face o copie de rezervă."
 "REALISTIC_APPLY","Aplică valorile realiste"

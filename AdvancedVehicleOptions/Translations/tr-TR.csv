@@ -201,7 +201,7 @@ Hızları tabelalardaki gibi görmek için seçenekler sayfasında ""Hızlar tab
 "IMPORT_MISSING","{0} tanesi oyununuzda yok (DLC veya asset eksik). Değerleri daha sonrası için saklanır."
 "DELETE_FILE","Dosyayı sil"
 "IMPORT","Ayarları içe aktar"
-"REALISTIC_HINT","Daha zorlu bir oyun için: gerçekçi azami hız, daha sakin hızlanma ve frenleme. Otomobiller ortalama dörtte bir kadar daha yavaş gider."
+"REALISTIC_HINT","Daha zorlu bir oyun için: daha sakin hızlanma ve frenleme, ayrıca oyunun gerçeklikten hızlı olduğu yerlerde gerçekçi azami hız (bisikletler, tramvaylar, metrolar, yük trenleri, gemiler). Otomobiller ortalama sekizde bir kadar daha yavaş gider."
 "REALISTIC_KEEPS","Yalnızca bu üç değer değişir. Diğer değişiklikleriniz (kapasite, renkler, ortaya çıkma ...) kalır."
 "REALISTIC_BACKUP","Önce bir yedek alınır."
 "REALISTIC_APPLY","Gerçekçi değerleri uygula"

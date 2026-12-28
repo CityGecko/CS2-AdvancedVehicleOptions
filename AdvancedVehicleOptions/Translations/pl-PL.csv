@@ -201,7 +201,7 @@ Aby widzieć prędkości jak na znakach, zaznacz „Prędkości jak na znakach�
 "IMPORT_MISSING","Brak w twojej grze (brakuje DLC lub assetu): {0}. Ich wartości zostaną zachowane na później."
 "DELETE_FILE","Usuń plik"
 "IMPORT","Importuj ustawienia"
-"REALISTIC_HINT","Dla większego wyzwania: realistyczna prędkość maksymalna, spokojniejsze przyspieszanie i hamowanie. Samochody jeżdżą średnio o około jedną czwartą wolniej."
+"REALISTIC_HINT","Dla większego wyzwania: spokojniejsze przyspieszanie i hamowanie oraz realistyczne prędkości maksymalne tam, gdzie gra jest szybsza niż rzeczywistość (rowery, tramwaje, metro, pociągi towarowe, statki). Samochody jeżdżą średnio o około jedną ósmą wolniej."
 "REALISTIC_KEEPS","Zastępowane są tylko te trzy wartości. Twoje inne zmiany (pojemność, kolory, pojawianie się ...) zostają."
 "REALISTIC_BACKUP","Najpierw powstaje kopia zapasowa."
 "REALISTIC_APPLY","Zastosuj realistyczne wartości"

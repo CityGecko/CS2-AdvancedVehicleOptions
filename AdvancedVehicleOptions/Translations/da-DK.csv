@@ -201,7 +201,7 @@ For at se hastighederne som på skiltene skal du markere ""Hastigheder som på s
 "IMPORT_MISSING","{0} af dem findes ikke i dit spil (DLC eller asset mangler). Deres værdier gemmes til senere."
 "DELETE_FILE","Slet fil"
 "IMPORT","Importér indstillinger"
-"REALISTIC_HINT","For en større udfordring: realistisk topfart, roligere acceleration og bremsning. Biler kører i gennemsnit omkring en fjerdedel langsommere."
+"REALISTIC_HINT","For en større udfordring: roligere acceleration og bremsning og realistisk topfart, hvor spillet er hurtigere end virkeligheden (cykler, sporvogne, metro, godstog, skibe). Biler kører i gennemsnit omkring en ottendedel langsommere."
 "REALISTIC_KEEPS","Kun disse tre værdier erstattes. Dine andre ændringer (kapacitet, farver, om de må dukke op ...) bliver."
 "REALISTIC_BACKUP","Først laves en sikkerhedskopi."
 "REALISTIC_APPLY","Anvend realistiske værdier"

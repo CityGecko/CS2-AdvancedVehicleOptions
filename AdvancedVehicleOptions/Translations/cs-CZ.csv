@@ -201,7 +201,7 @@ Chcete-li vidět rychlosti jako na značkách, zaškrtněte na stránce možnost
 "IMPORT_MISSING","Ve vaší hře chybí (chybí DLC nebo asset): {0}. Jejich hodnoty zůstanou uchované na později."
 "DELETE_FILE","Smazat soubor"
 "IMPORT","Importovat nastavení"
-"REALISTIC_HINT","Pro větší výzvu: realistická maximální rychlost, klidnější zrychlení a brzdění. Auta jezdí v průměru asi o čtvrtinu pomaleji."
+"REALISTIC_HINT","Pro větší výzvu: klidnější zrychlení a brzdění a realistické maximální rychlosti tam, kde je hra rychlejší než skutečnost (kola, tramvaje, metro, nákladní vlaky, lodě). Auta jezdí v průměru asi o osminu pomaleji."
 "REALISTIC_KEEPS","Nahradí se jen tyto tři hodnoty. Vaše ostatní změny (kapacita, barvy, výskyt ...) zůstanou."
 "REALISTIC_BACKUP","Nejprve se vytvoří záloha."
 "REALISTIC_APPLY","Použít realistické hodnoty"

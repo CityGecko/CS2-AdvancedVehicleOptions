@@ -201,7 +201,7 @@ Para ver las velocidades como en las señales, marca «Velocidades como en las s
 "IMPORT_MISSING","{0} de ellos no están en tu juego (falta un DLC o asset). Sus valores se conservan para más adelante."
 "DELETE_FILE","Eliminar archivo"
 "IMPORT","Importar ajustes"
-"REALISTIC_HINT","Para un reto mayor: velocidad máxima realista, aceleración y frenado más suaves. Los coches van de media alrededor de una cuarta parte más lentos."
+"REALISTIC_HINT","Para un reto mayor: aceleración y frenado más suaves, y velocidades máximas realistas donde el juego es más rápido que la realidad (bicicletas, tranvías, metros, trenes de mercancías, barcos). Los coches van de media alrededor de una octava parte más lentos."
 "REALISTIC_KEEPS","Solo se sustituyen estos tres valores. Tus demás cambios (capacidad, colores, aparición ...) se mantienen."
 "REALISTIC_BACKUP","Antes se hace una copia de seguridad."
 "REALISTIC_APPLY","Aplicar valores realistas"

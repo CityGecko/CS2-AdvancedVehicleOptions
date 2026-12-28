@@ -201,7 +201,7 @@ Ha a sebességeket a táblák szerint szeretnéd látni, jelöld be a beállít�
 "IMPORT_MISSING","Ebből {0} nincs meg a játékodban (hiányzó DLC vagy asset). Az értékeik megmaradnak későbbre."
 "DELETE_FILE","Fájl törlése"
 "IMPORT","Beállítások importálása"
-"REALISTIC_HINT","Nagyobb kihíváshoz: valósághű végsebesség, nyugodtabb gyorsítás és fékezés. Az autók átlagosan körülbelül negyedével lassabban mennek."
+"REALISTIC_HINT","Nagyobb kihíváshoz: nyugodtabb gyorsítás és fékezés, valamint valósághű végsebesség ott, ahol a játék gyorsabb a valóságnál (kerékpárok, villamosok, metrók, tehervonatok, hajók). Az autók átlagosan körülbelül nyolcadával lassabban mennek."
 "REALISTIC_KEEPS","Csak ez a három érték cserélődik. A többi módosításod (kapacitás, színek, megjelenés ...) megmarad."
 "REALISTIC_BACKUP","Előtte biztonsági mentés készül."
 "REALISTIC_APPLY","Valósághű értékek alkalmazása"

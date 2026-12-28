@@ -67,6 +67,18 @@ Same savegame reloaded for every run, measured by AVO (`TrafficMeterSystem`),
 Decision (19 December 2026): variant B. It is an optional extra for players who want a bigger challenge. Traffic is slower but not more congested than with the game's values, and starting
 and stopping look normal in the game. Only cars on roads are measured, not rail vehicles and ships.
 
+### Since 1.1.0: speeds as on the signs
+The 19 December runs used the table speeds as game values (half the real speed compared with the signs). With the speeds
+doubled, cars keep the game's maximum speed and only get the calmer acceleration and braking. Measured on 28 December
+2026 with another savegame (Karl's city), same savegame reloaded for both runs, minutes 7-46 (01:32 to 14:23):
+
+| Variant | Average speed | Of possible speed | Standing | Cars on roads |
+|---|---|---|---|---|
+| Game values | 60.7 km/h | 54.7 % | 18.8 % | 3120 |
+| **Realistic values (1.1.0)** | **52.9 km/h** | **47.4 %** | **21.4 %** | **3520** |
+
+Cars drive about an eighth slower on average (-13 %); the hint in the window says so.
+
 ## Open
 - Harbours and stations: to be checked in the game.
-- Speed limits of tracks and waterways are not known yet.
+- Speed limits of waterways are not known yet (tracks: as on the signs, tram 160 = 80, train 320 = 160).

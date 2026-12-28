@@ -201,7 +201,7 @@ Um die Geschwindigkeiten wie auf den Schildern zu sehen, auf der Optionsseite �
 "IMPORT_MISSING","{0} davon sind nicht in deinem Spiel (DLC oder Asset fehlt). Ihre Werte bleiben für später erhalten."
 "DELETE_FILE","Datei löschen"
 "IMPORT","Einstellungen importieren"
-"REALISTIC_HINT","Für eine größere Herausforderung: realistische Höchstgeschwindigkeit, ruhigeres Beschleunigen und Bremsen. Autos fahren im Schnitt etwa ein Viertel langsamer."
+"REALISTIC_HINT","Für eine größere Herausforderung: ruhigeres Anfahren und Bremsen, dazu realistische Höchstgeschwindigkeiten, wo das Spiel schneller ist als die Wirklichkeit (Fahrräder, Straßenbahnen, U-Bahnen, Güterzüge, Schiffe). Autos fahren im Schnitt etwa ein Achtel langsamer."
 "REALISTIC_KEEPS","Nur diese drei Werte werden ersetzt. Deine anderen Änderungen (Kapazität, Farben, Spawnen ...) bleiben."
 "REALISTIC_BACKUP","Vorher wird eine Sicherung erstellt."
 "REALISTIC_APPLY","Realistische Werte anwenden"

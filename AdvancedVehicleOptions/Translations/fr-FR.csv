@@ -201,7 +201,7 @@ Pour voir les vitesses comme sur les panneaux, cochez « Vitesses comme sur les 
 "IMPORT_MISSING","{0} d'entre eux ne sont pas dans votre jeu (DLC ou asset manquant). Leurs valeurs sont gardées pour plus tard."
 "DELETE_FILE","Supprimer le fichier"
 "IMPORT","Importer les réglages"
-"REALISTIC_HINT","Pour un plus grand défi : vitesse max réaliste, accélération et freinage plus calmes. Les voitures roulent en moyenne environ un quart moins vite."
+"REALISTIC_HINT","Pour un plus grand défi : accélération et freinage plus calmes, et vitesses max réalistes là où le jeu est plus rapide que la réalité (vélos, tramways, métros, trains de marchandises, navires). Les voitures roulent en moyenne environ un huitième moins vite."
 "REALISTIC_KEEPS","Seules ces trois valeurs sont remplacées. Vos autres modifications (capacité, couleurs, apparition ...) restent."
 "REALISTIC_BACKUP","Une sauvegarde est d'abord créée."
 "REALISTIC_APPLY","Appliquer les valeurs réalistes"

@@ -201,7 +201,7 @@ Jos haluat nähdä nopeudet kuten merkeissä, valitse asetussivulla ”Nopeudet 
 "IMPORT_MISSING","{0} niistä ei ole pelissäsi (DLC tai asset puuttuu). Niiden arvot säilyvät myöhempää varten."
 "DELETE_FILE","Poista tiedosto"
 "IMPORT","Tuo asetukset"
-"REALISTIC_HINT","Suurempaan haasteeseen: realistinen huippunopeus, rauhallisempi kiihdytys ja jarrutus. Autot ajavat keskimäärin noin neljänneksen hitaammin."
+"REALISTIC_HINT","Suurempaan haasteeseen: rauhallisempi kiihdytys ja jarrutus sekä realistiset huippunopeudet siellä, missä peli on todellisuutta nopeampi (polkupyörät, raitiovaunut, metrot, tavarajunat, laivat). Autot ajavat keskimäärin noin kahdeksanneksen hitaammin."
 "REALISTIC_KEEPS","Vain nämä kolme arvoa korvataan. Muut muutoksesi (kapasiteetti, värit, ilmestyminen ...) säilyvät."
 "REALISTIC_BACKUP","Ensin tehdään varmuuskopio."
 "REALISTIC_APPLY","Käytä realistisia arvoja"
