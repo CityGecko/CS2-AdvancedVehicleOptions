@@ -10,16 +10,16 @@
 "LOCATE","Näytä seuraava kaupungissa"
 "STATE_DRIVING","Ajoneuvo ajaa {0}"
 "STATE_LIMIT",", sallittu {0}"
-"SPEED_INFO_SIGNS","Nopeudet kuten merkeissä: pelin nopeusrajoitusmerkit näyttävät puolet ajoneuvojen todellisesta nopeudesta. AVO näyttää kaikki nopeudet merkkien mittakaavassa.
+"SPEED_INFO_SIGNS","Nopeudet vastaavat liikennemerkkejä: pelin nopeusrajoitusmerkit näyttävät puolet ajoneuvojen todellisesta nopeudesta. AVO näyttää kaikki nopeudet merkkien mittakaavassa.
 
 Esimerkki: tiellä, jonka merkki on {0}, autot ajavat pelissä jopa {1}. Kuorma-auto, jonka nopeudeksi näytetään {2}, ajaa jopa {3}.
 
-Asetussivu: ”Nopeudet kuten merkeissä”."
+Asetussivu: ”Sovita nopeudet liikennemerkkeihin”."
 "SPEED_INFO_GAME","Nopeudet ovat pelin omia arvoja. Pelin nopeusrajoitusmerkit näyttävät niistä puolet.
 
 Esimerkki: tiellä, jonka merkki on {0}, autot ajavat pelissä jopa {1}.
 
-Jos haluat nähdä nopeudet kuten merkeissä, valitse asetussivulla ”Nopeudet kuten merkeissä”."
+Jos haluat nähdä nopeudet kuten merkeissä, valitse asetussivulla ”Sovita nopeudet liikennemerkkeihin”."
 "STATE_PARKED","Ajoneuvo on pysäköity"
 "STATE_STOPPED","Ajoneuvo seisoo"
 "IN_CITY","Kaupungissa: {0} ajossa, {1} pysäköity"
@@ -260,7 +260,7 @@ Ei valittu: AVO-ikkuna säilyttää kokonsa."
 Ei valittu: suuri ikkuna avautuu kaikkine arvoineen."
 "OPTION_CATEGORIES_ALPHABETICAL_DESC","Valittu: Järjestää AVO-ikkunan luokat aakkosjärjestykseen.
 Ei valittu: sama järjestys kuin Cities: Skylinesin AVOssa (asukkaat, teollisuus, kaupungin palvelut, joukkoliikenne, rahti matkustajaliikenteen vieressä)."
-"OPTION_SPEEDS_AS_ON_SIGNS","Nopeudet kuten merkeissä"
+"OPTION_SPEEDS_AS_ON_SIGNS","Sovita nopeudet liikennemerkkeihin"
 "OPTION_SPEEDS_AS_ON_SIGNS_DESC","Valittu: AVO näyttää kaikki nopeudet pelin nopeusrajoitusmerkkien mittakaavassa. Merkit näyttävät puolet ajoneuvojen nopeudesta: tiellä, jonka merkki on 40 km/h, autot ajavat jopa 80 km/h.
 Ei valittu: pelin omat arvot.
 Vain näyttö muuttuu, tallennetut arvot pysyvät samoina."

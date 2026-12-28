@@ -10,16 +10,16 @@
 "LOCATE","Vis næste i byen"
 "STATE_DRIVING","Køretøjet kører {0}"
 "STATE_LIMIT",", tilladt {0}"
-"SPEED_INFO_SIGNS","Hastigheder som på skiltene: spillets fartskilte viser halvdelen af den fart, køretøjerne faktisk kører. AVO viser alle hastigheder i skiltenes skala.
+"SPEED_INFO_SIGNS","Hastigheder passer til vejskiltene: spillets fartskilte viser halvdelen af den fart, køretøjerne faktisk kører. AVO viser alle hastigheder i skiltenes skala.
 
 Eksempel: på en vej med skilt {0} kører biler op til {1} i spillet. En lastbil vist med {2} kører op til {3}.
 
-Indstillingssiden: ""Hastigheder som på skiltene""."
+Indstillingssiden: ""Tilpas hastigheder til vejskiltene""."
 "SPEED_INFO_GAME","Hastighederne er spillets egne værdier. Spillets fartskilte viser halvdelen af dem.
 
 Eksempel: på en vej med skilt {0} kører biler op til {1} i spillet.
 
-For at se hastighederne som på skiltene skal du markere ""Hastigheder som på skiltene"" på indstillingssiden."
+For at se hastighederne som på skiltene skal du markere ""Tilpas hastigheder til vejskiltene"" på indstillingssiden."
 "STATE_PARKED","Køretøjet er parkeret"
 "STATE_STOPPED","Køretøjet holder stille"
 "IN_CITY","I byen: {0} kører, {1} parkeret"
@@ -260,7 +260,7 @@ Ikke markeret: AVO-vinduet beholder sin størrelse."
 Ikke markeret: det store vindue med alle værdier åbnes."
 "OPTION_CATEGORIES_ALPHABETICAL_DESC","Markeret: Sorterer kategorilisten i AVO-vinduet alfabetisk efter navn.
 Ikke markeret: rækkefølgen fra AVO til Cities: Skylines (borgere, industri, bytjenester, offentlig transport, gods ved siden af passagertransport)."
-"OPTION_SPEEDS_AS_ON_SIGNS","Hastigheder som på skiltene"
+"OPTION_SPEEDS_AS_ON_SIGNS","Tilpas hastigheder til vejskiltene"
 "OPTION_SPEEDS_AS_ON_SIGNS_DESC","Markeret: AVO viser alle hastigheder i samme skala som spillets fartskilte. Skiltene viser halvdelen af den fart, køretøjerne kører: på en vej med skilt 40 km/h kører biler op til 80 km/h.
 Ikke markeret: spillets egne værdier.
 Kun visningen ændres, de gemte værdier forbliver de samme."

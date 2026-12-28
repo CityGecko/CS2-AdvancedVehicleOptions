@@ -10,16 +10,16 @@
 "LOCATE","Tampilkan berikutnya di kota"
 "STATE_DRIVING","Kendaraan melaju {0}"
 "STATE_LIMIT",", diizinkan {0}"
-"SPEED_INFO_SIGNS","Kecepatan seperti di rambu: rambu batas kecepatan game menunjukkan setengah dari kecepatan kendaraan yang sebenarnya. AVO menampilkan semua kecepatan dengan skala rambu.
+"SPEED_INFO_SIGNS","Kecepatan sesuai rambu: rambu batas kecepatan game menunjukkan setengah dari kecepatan kendaraan yang sebenarnya. AVO menampilkan semua kecepatan dengan skala rambu.
 
 Contoh: di jalan dengan rambu {0}, mobil melaju hingga {1} di dalam game. Truk yang ditampilkan {2} melaju hingga {3}.
 
-Halaman opsi: ""Kecepatan seperti di rambu""."
+Halaman opsi: ""Sesuaikan kecepatan dengan rambu""."
 "SPEED_INFO_GAME","Kecepatan adalah nilai asli game. Rambu batas kecepatan game menunjukkan setengahnya.
 
 Contoh: di jalan dengan rambu {0}, mobil melaju hingga {1} di dalam game.
 
-Untuk melihat kecepatan seperti di rambu, centang ""Kecepatan seperti di rambu"" di halaman opsi."
+Untuk melihat kecepatan seperti di rambu, centang ""Sesuaikan kecepatan dengan rambu"" di halaman opsi."
 "STATE_PARKED","Kendaraan parkir"
 "STATE_STOPPED","Kendaraan berhenti"
 "IN_CITY","Di kota: {0} berjalan, {1} parkir"
@@ -260,7 +260,7 @@ Tidak dicentang: jendela AVO tetap pada ukurannya."
 Tidak dicentang: jendela besar dengan semua nilai terbuka."
 "OPTION_CATEGORIES_ALPHABETICAL_DESC","Dicentang: Mengurutkan daftar kategori jendela AVO menurut abjad.
 Tidak dicentang: urutan AVO untuk Cities: Skylines (warga, industri, layanan kota, transportasi umum, kargo di samping penumpang)."
-"OPTION_SPEEDS_AS_ON_SIGNS","Kecepatan seperti di rambu"
+"OPTION_SPEEDS_AS_ON_SIGNS","Sesuaikan kecepatan dengan rambu"
 "OPTION_SPEEDS_AS_ON_SIGNS_DESC","Dicentang: AVO menampilkan semua kecepatan dengan skala rambu batas kecepatan game. Rambu menunjukkan setengah dari kecepatan kendaraan: di jalan dengan rambu 40 km/h, mobil melaju hingga 80 km/h.
 Tidak dicentang: nilai asli game.
 Hanya tampilan yang berubah, nilai yang disimpan tetap sama."

@@ -10,16 +10,16 @@
 "LOCATE","Ukázat další ve městě"
 "STATE_DRIVING","Vozidlo jede {0}"
 "STATE_LIMIT",", povoleno {0}"
-"SPEED_INFO_SIGNS","Rychlosti jako na značkách: rychlostní značky hry ukazují polovinu rychlosti, kterou vozidla skutečně jezdí. AVO ukazuje všechny rychlosti v měřítku značek.
+"SPEED_INFO_SIGNS","Rychlosti odpovídající značkám: rychlostní značky hry ukazují polovinu rychlosti, kterou vozidla skutečně jezdí. AVO ukazuje všechny rychlosti v měřítku značek.
 
 Příklad: na silnici se značkou {0} jezdí auta ve hře až {1}. Nákladní auto zobrazené s {2} jede až {3}.
 
-Stránka možností: „Rychlosti jako na značkách“."
+Stránka možností: „Přizpůsobit rychlosti značkám“."
 "SPEED_INFO_GAME","Rychlosti jsou vlastní hodnoty hry. Rychlostní značky hry ukazují jejich polovinu.
 
 Příklad: na silnici se značkou {0} jezdí auta ve hře až {1}.
 
-Chcete-li vidět rychlosti jako na značkách, zaškrtněte na stránce možností „Rychlosti jako na značkách“."
+Chcete-li vidět rychlosti jako na značkách, zaškrtněte na stránce možností „Přizpůsobit rychlosti značkám“."
 "STATE_PARKED","Vozidlo je zaparkované"
 "STATE_STOPPED","Vozidlo stojí"
 "IN_CITY","Ve městě: jedoucí {0}, zaparkovaná {1}"
@@ -260,7 +260,7 @@ Nezaškrtnuto: okno AVO si ponechá svou velikost."
 Nezaškrtnuto: otevře se velké okno se všemi hodnotami."
 "OPTION_CATEGORIES_ALPHABETICAL_DESC","Zaškrtnuto: Seřadí seznam kategorií v okně AVO abecedně podle názvu.
 Nezaškrtnuto: pořadí z AVO pro Cities: Skylines (občané, průmysl, městské služby, veřejná doprava, náklad vedle cestujících)."
-"OPTION_SPEEDS_AS_ON_SIGNS","Rychlosti jako na značkách"
+"OPTION_SPEEDS_AS_ON_SIGNS","Přizpůsobit rychlosti značkám"
 "OPTION_SPEEDS_AS_ON_SIGNS_DESC","Zaškrtnuto: AVO ukazuje všechny rychlosti v měřítku rychlostních značek hry. Značky ukazují polovinu rychlosti, kterou vozidla jezdí: na silnici se značkou 40 km/h jezdí auta až 80 km/h.
 Nezaškrtnuto: vlastní hodnoty hry.
 Mění se jen zobrazení, uložené hodnoty zůstávají stejné."

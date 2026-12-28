@@ -10,16 +10,16 @@
 "LOCATE","Pokaż następny w mieście"
 "STATE_DRIVING","Pojazd jedzie {0}"
 "STATE_LIMIT",", dozwolone {0}"
-"SPEED_INFO_SIGNS","Prędkości jak na znakach: znaki ograniczenia prędkości w grze pokazują połowę prędkości, z jaką pojazdy naprawdę jeżdżą. AVO pokazuje wszystkie prędkości w skali znaków.
+"SPEED_INFO_SIGNS","Prędkości zgodne ze znakami: znaki ograniczenia prędkości w grze pokazują połowę prędkości, z jaką pojazdy naprawdę jeżdżą. AVO pokazuje wszystkie prędkości w skali znaków.
 
 Przykład: na drodze ze znakiem {0} samochody jeżdżą w grze do {1}. Ciężarówka pokazana z {2} jeździ do {3}.
 
-Strona opcji: „Prędkości jak na znakach”."
+Strona opcji: „Dopasuj prędkości do znaków”."
 "SPEED_INFO_GAME","Prędkości to własne wartości gry. Znaki ograniczenia prędkości w grze pokazują ich połowę.
 
 Przykład: na drodze ze znakiem {0} samochody jeżdżą w grze do {1}.
 
-Aby widzieć prędkości jak na znakach, zaznacz „Prędkości jak na znakach” na stronie opcji."
+Aby widzieć prędkości jak na znakach, zaznacz „Dopasuj prędkości do znaków” na stronie opcji."
 "STATE_PARKED","Pojazd zaparkowany"
 "STATE_STOPPED","Pojazd stoi"
 "IN_CITY","W mieście: jadące {0}, zaparkowane {1}"
@@ -260,7 +260,7 @@ Niezaznaczone: okno AVO zachowuje swój rozmiar."
 Niezaznaczone: otwiera się duże okno ze wszystkimi wartościami."
 "OPTION_CATEGORIES_ALPHABETICAL_DESC","Zaznaczone: Sortuje listę kategorii w oknie AVO alfabetycznie według nazwy.
 Niezaznaczone: kolejność z AVO dla Cities: Skylines (mieszkańcy, przemysł, służby miejskie, transport publiczny, towary obok pasażerów)."
-"OPTION_SPEEDS_AS_ON_SIGNS","Prędkości jak na znakach"
+"OPTION_SPEEDS_AS_ON_SIGNS","Dopasuj prędkości do znaków"
 "OPTION_SPEEDS_AS_ON_SIGNS_DESC","Zaznaczone: AVO pokazuje wszystkie prędkości w skali znaków ograniczenia prędkości z gry. Znaki pokazują połowę prędkości, z jaką jeżdżą pojazdy: na drodze ze znakiem 40 km/h samochody jeżdżą do 80 km/h.
 Niezaznaczone: własne wartości gry.
 Zmienia się tylko wyświetlanie, zapisane wartości pozostają takie same."

@@ -74,7 +74,7 @@ const MPH_SIGNS = mapped("mph", (kmh) => interpolate(NA_SIGNS, kmh, 1), (mph) =>
 const METRES = converter("m/s²", 1, 2);
 const FEET = converter("ft/s²", FEET_PER_METRE, 1);
 
-/** Option "Speeds as on the signs" (Setting.SpeedsAsOnSigns). */
+/** Option "Match speeds to road signs" (Setting.SpeedsAsOnSigns). */
 const speedsAsOnSigns$ = bindValue<boolean>("avo", "speedsAsOnSigns", true);
 /** The city has the North American theme: mph signs with their own steps (NA_SIGNS). */
 const northAmericanSigns$ = bindValue<boolean>("avo", "northAmericanSigns", false);

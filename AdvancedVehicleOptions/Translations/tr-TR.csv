@@ -10,16 +10,16 @@
 "LOCATE","Şehirde sonrakini göster"
 "STATE_DRIVING","Araç {0} hızla gidiyor"
 "STATE_LIMIT",", izin verilen {0}"
-"SPEED_INFO_SIGNS","Hızlar tabelalardaki gibi: oyunun hız sınırı tabelaları araçların gerçekte gittiği hızın yarısını gösterir. AVO tüm hızları tabelaların ölçeğinde gösterir.
+"SPEED_INFO_SIGNS","Tabelalara uygun hızlar: oyunun hız sınırı tabelaları araçların gerçekte gittiği hızın yarısını gösterir. AVO tüm hızları tabelaların ölçeğinde gösterir.
 
 Örnek: {0} tabelalı bir yolda arabalar oyunda {1}'ye kadar gider. {2} olarak gösterilen bir kamyon {3}'ye kadar gider.
 
-Seçenekler sayfası: ""Hızlar tabelalardaki gibi""."
+Seçenekler sayfası: ""Hızları tabelalara uydur""."
 "SPEED_INFO_GAME","Hızlar oyunun kendi değerleridir. Oyunun hız sınırı tabelaları bunların yarısını gösterir.
 
 Örnek: {0} tabelalı bir yolda arabalar oyunda {1}'ye kadar gider.
 
-Hızları tabelalardaki gibi görmek için seçenekler sayfasında ""Hızlar tabelalardaki gibi"" seçeneğini işaretleyin."
+Hızları tabelalardaki gibi görmek için seçenekler sayfasında ""Hızları tabelalara uydur"" seçeneğini işaretleyin."
 "STATE_PARKED","Araç park hâlinde"
 "STATE_STOPPED","Araç duruyor"
 "IN_CITY","Şehirde: {0} seyir hâlinde, {1} park hâlinde"
@@ -260,7 +260,7 @@ Hızları tabelalardaki gibi görmek için seçenekler sayfasında ""Hızlar tab
 İşaretsiz: tüm değerlerin bulunduğu büyük pencere açılır."
 "OPTION_CATEGORIES_ALPHABETICAL_DESC","İşaretli: AVO penceresindeki kategori listesini ada göre alfabetik sıralar.
 İşaretsiz: Cities: Skylines için AVO'nun sırası (vatandaşlar, sanayi, şehir hizmetleri, toplu taşıma, yolcunun yanında yük)."
-"OPTION_SPEEDS_AS_ON_SIGNS","Hızlar tabelalardaki gibi"
+"OPTION_SPEEDS_AS_ON_SIGNS","Hızları tabelalara uydur"
 "OPTION_SPEEDS_AS_ON_SIGNS_DESC","İşaretli: AVO tüm hızları oyunun hız sınırı tabelalarının ölçeğinde gösterir. Tabelalar araçların gittiği hızın yarısını gösterir: 40 km/h tabelalı bir yolda arabalar 80 km/h'ye kadar gider.
 İşaretsiz: oyunun kendi değerleri.
 Yalnızca gösterim değişir, kaydedilen değerler aynı kalır."

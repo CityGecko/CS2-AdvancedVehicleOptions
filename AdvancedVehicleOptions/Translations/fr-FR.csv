@@ -10,16 +10,16 @@
 "LOCATE","Montrer le suivant en ville"
 "STATE_DRIVING","Véhicule roulant à {0}"
 "STATE_LIMIT",", autorisé {0}"
-"SPEED_INFO_SIGNS","Vitesses comme sur les panneaux : les panneaux de limitation du jeu indiquent la moitié de la vitesse réelle des véhicules. AVO affiche toutes les vitesses à l'échelle des panneaux.
+"SPEED_INFO_SIGNS","Vitesses adaptées aux panneaux : les panneaux de limitation du jeu indiquent la moitié de la vitesse réelle des véhicules. AVO affiche toutes les vitesses à l'échelle des panneaux.
 
 Exemple : sur une route signalée à {0}, les voitures roulent jusqu'à {1} dans le jeu. Un camion affiché à {2} roule jusqu'à {3}.
 
-Page des options : « Vitesses comme sur les panneaux »."
+Page des options : « Adapter les vitesses aux panneaux »."
 "SPEED_INFO_GAME","Les vitesses sont les valeurs propres du jeu. Les panneaux de limitation du jeu en indiquent la moitié.
 
 Exemple : sur une route signalée à {0}, les voitures roulent jusqu'à {1} dans le jeu.
 
-Pour voir les vitesses comme sur les panneaux, cochez « Vitesses comme sur les panneaux » dans la page des options."
+Pour voir les vitesses comme sur les panneaux, cochez « Adapter les vitesses aux panneaux » dans la page des options."
 "STATE_PARKED","Véhicule garé"
 "STATE_STOPPED","Véhicule à l'arrêt"
 "IN_CITY","Dans la ville : {0} en circulation, {1} garés"
@@ -260,7 +260,7 @@ Décoché : la fenêtre AVO garde sa taille."
 Décoché : la grande fenêtre s'ouvre avec toutes les valeurs."
 "OPTION_CATEGORIES_ALPHABETICAL_DESC","Coché : Trie la liste des catégories de la fenêtre AVO par ordre alphabétique.
 Décoché : l'ordre d'AVO pour Cities: Skylines (citoyens, industries, services de la ville, transports publics, marchandises à côté des passagers)."
-"OPTION_SPEEDS_AS_ON_SIGNS","Vitesses comme sur les panneaux"
+"OPTION_SPEEDS_AS_ON_SIGNS","Adapter les vitesses aux panneaux"
 "OPTION_SPEEDS_AS_ON_SIGNS_DESC","Coché : AVO affiche toutes les vitesses à l'échelle des panneaux de limitation du jeu. Les panneaux indiquent la moitié de la vitesse des véhicules : sur une route signalée à 40 km/h, les voitures roulent jusqu'à 80 km/h.
 Décoché : les valeurs propres du jeu.
 Seul l'affichage change, les valeurs enregistrées restent les mêmes."

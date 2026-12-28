@@ -1,12 +1,28 @@
 # Changelog
 
-## 1.1.0 - not published yet
+## 1.1.0 - 2026-12-28
 
-- Speeds as on the signs: the speed signs of the game show half the speed vehicles drive (a road signed 40 km/h lets cars drive 80 km/h). AVO now shows all speeds at the scale of the signs, in mph following the game's North American signs. A small "i" next to each speed explains it. The option "Speeds as on the signs" switches back to the game's own values. Only the display changes: stored values, exported files and savegames stay the same. If you type a number you noted before this version, it is now twice as fast; a blue note appears when a typed speed is more than 1.5 times the game's value.
-- The vehicle shown in the city: speed limit of its lane next to its speed, for example "Vehicle driving at 72 km/h (limit 70 km/h)". It is the limit the game uses, also when traffic signs or mods like Road Builder set it; doubled on an emergency drive, as in the game. Cars, buses, trucks, trains, trams, subways and ships.
-- Log line when the shown vehicle is clearly faster than its lane allows.
-- Realistic values: the speeds are now meant as on the signs (a truck at 90 drives like a real truck on a road signed 90). Up to 1.0.0 they made vehicles half as fast as real ones. Apply the realistic values again to get the new speeds.
-- Log after loading a city: speed limits of all lanes compared with their roads, the speed of every road and track, and the value of every speed sign.
+Answer to the report "vehicles drive faster than the road allows": they do, as the game intends. Its speed signs show half the speed vehicles may drive (a road signed 40 km/h lets cars drive 80 km/h). Neither AVO nor another mod causes it.
+
+**Speeds match the road signs**
+- AVO now shows all speeds at the scale of the signs: km/h halved; mph following the North American signs in a North American city, else the km/h signs in mph.
+- A small "i" next to the max speed explains it, with examples in your unit.
+- Option "Match speeds to road signs" (on by default) switches back to the game's own values.
+- Only the display changes: stored values, exported files and savegames stay the same. A number you noted before this version is now twice as fast if you type it again; a blue note appears when a typed speed is more than 1.5 times the game's value.
+
+**Small window**
+- Speed limit of the lane next to the speed: "Vehicle driving at 30 km/h, allowed 40 km/h". It is the limit the game uses, also when mods like Road Builder set it, and doubled on an emergency drive, as in the game. Cars, buses, trucks, trains, trams, subways and ships.
+
+**Realistic values**
+- The speeds are now meant as on the signs (a truck at 90 drives like a real truck on a road signed 90). Up to 1.0.0 they made vehicles half as fast as real ones.
+- Cars keep their speed and get calmer acceleration and braking; realistic max speeds where the game is faster than reality (bicycles, trams, subways, cargo trains, ships). Cars drive about an eighth slower on average (measured).
+- Apply the realistic values again to get the new ones.
+
+**Log**
+- A line when the shown vehicle is clearly faster than its lane allows.
+- After loading a city: speed limits of all lanes compared with their roads, the speed of every road and track, and the value of every speed sign.
+
+AI Disclaimer: With release of Advanced Vehicle Options evo 1.1.0, parts of this mod have been co-authored by Anthropic Claude. All commits are reviewed, confirmed and tested by myself on my own machine/in my local environment. The preview image and the icons of the passenger, subway and tram cars were drawn with Microsoft Copilot and adjusted with the help of Anthropic Claude.
 
 ## 1.0.0 - 2026-12-22, first release
 

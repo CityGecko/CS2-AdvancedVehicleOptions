@@ -897,7 +897,7 @@ const FieldRow = (props: { vehicle: string; category: string; field: Field; lock
     const unit = converter ? converter.unit : field.unitKey ? t(field.unitKey, field.unit) : field.unit;
     const show = converter ? converter.format : format;
     const [text, setText] = useState(show(f.value));
-    // New value from the game (after apply, another vehicle, another unit or the option "Speeds as on the signs"): show it.
+    // New value from the game (after apply, another vehicle, another unit or the option "Match speeds to road signs"): show it.
     useEffect(() => setText(show(f.value)), [props.vehicle, f.value, unit, converter]);
     const commit = () => {
         const typed = text.trim();

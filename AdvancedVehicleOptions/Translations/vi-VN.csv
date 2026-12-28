@@ -10,16 +10,16 @@
 "LOCATE","Xe tiếp theo trong thành phố"
 "STATE_DRIVING","Phương tiện đang chạy {0}"
 "STATE_LIMIT",", cho phép {0}"
-"SPEED_INFO_SIGNS","Tốc độ như trên biển báo: biển báo tốc độ trong game chỉ bằng một nửa tốc độ thật của xe. AVO hiển thị mọi tốc độ theo tỷ lệ của biển báo.
+"SPEED_INFO_SIGNS","Tốc độ khớp với biển báo: biển báo tốc độ trong game chỉ bằng một nửa tốc độ thật của xe. AVO hiển thị mọi tốc độ theo tỷ lệ của biển báo.
 
 Ví dụ: trên đường có biển {0}, ô tô chạy tới {1} trong game. Xe tải hiển thị {2} chạy tới {3}.
 
-Trang tùy chọn: ""Tốc độ như trên biển báo""."
+Trang tùy chọn: ""Khớp tốc độ với biển báo""."
 "SPEED_INFO_GAME","Tốc độ là giá trị gốc của game. Biển báo tốc độ trong game chỉ bằng một nửa.
 
 Ví dụ: trên đường có biển {0}, ô tô chạy tới {1} trong game.
 
-Để xem tốc độ như trên biển báo, hãy chọn ""Tốc độ như trên biển báo"" trong trang tùy chọn."
+Để xem tốc độ như trên biển báo, hãy chọn ""Khớp tốc độ với biển báo"" trong trang tùy chọn."
 "STATE_PARKED","Phương tiện đang đỗ"
 "STATE_STOPPED","Phương tiện đang dừng"
 "IN_CITY","Trong thành phố: {0} đang chạy, {1} đang đỗ"
@@ -260,7 +260,7 @@ Không chọn: cửa sổ AVO giữ nguyên kích thước."
 Không chọn: mở cửa sổ lớn với mọi giá trị."
 "OPTION_CATEGORIES_ALPHABETICAL_DESC","Chọn: Sắp xếp danh sách danh mục của cửa sổ AVO theo thứ tự chữ cái.
 Không chọn: thứ tự của AVO cho Cities: Skylines (cư dân, công nghiệp, dịch vụ thành phố, giao thông công cộng, hàng hóa bên cạnh hành khách)."
-"OPTION_SPEEDS_AS_ON_SIGNS","Tốc độ như trên biển báo"
+"OPTION_SPEEDS_AS_ON_SIGNS","Khớp tốc độ với biển báo"
 "OPTION_SPEEDS_AS_ON_SIGNS_DESC","Chọn: AVO hiển thị mọi tốc độ theo tỷ lệ của biển báo tốc độ trong game. Biển báo chỉ bằng một nửa tốc độ xe chạy: trên đường có biển 40 km/h, ô tô chạy tới 80 km/h.
 Không chọn: giá trị gốc của game.
 Chỉ phần hiển thị thay đổi, giá trị đã lưu vẫn giữ nguyên."

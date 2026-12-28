@@ -28,6 +28,8 @@ The spiritual successor of Advanced Vehicle Options for Cities: Skylines. Many t
 - Choose a vehicle in the list and change its values. Driving values work at once. Spawning is for new vehicles; "Remove driving" and "Remove parked" clear the old ones.
 - Or click a vehicle in the city and choose "Show in AVO" in its info panel.
 - "Show next in the city" takes the camera to the next vehicle of this type.
+- Speeds match the road signs: the game's speed signs show half the speed vehicles drive. AVO shows speeds at the scale of the signs, the "i" next to the max speed explains it. An option switches back to the game's own values.
+- The small window shows the speed of the vehicle and the speed limit of its lane.
 - Keys while the mouse is over the window: arrow up and down walk through the list, Space switches spawning, Delete empties the search field.
 - Changed vehicles have a yellow dot. "Default values" brings back the original values.
 
@@ -35,7 +37,7 @@ The spiritual successor of Advanced Vehicle Options for Cities: Skylines. Many t
 
 - Use your changes for all cities, or for this city only. Values of a city are saved with the city.
 - Export your changes to a file and import them again. AVO makes a backup before it replaces your values.
-- Realistic values: realistic maximum speeds with calmer acceleration and braking. A bigger challenge, cars drive about a quarter slower on average.
+- Realistic values: calmer acceleration and braking, and realistic maximum speeds where the game is faster than reality. A bigger challenge, cars drive about an eighth slower on average.
 - Workshop mod vehicles at game standard: vehicles from mods get at most the driving values of the game's own vehicles of the same kind. No more cars with 450 km/h.
 
 ## Vehicles from mods
@@ -50,6 +52,7 @@ The spiritual successor of Advanced Vehicle Options for Cities: Skylines. Many t
 - Why does "Show next in the city" skip a parked car? Cars in garages and vehicles in depots are not drawn by the game. AVO shows how many there are.
 - I switched a car off and still see it. It stays until its owner no longer needs it. "Remove driving" and "Remove parked" remove it right away.
 - Does it work with other mods that change vehicle values? Two mods that change the same value get in each other's way. Use only one of them for it.
+- Why does a car drive 80 km/h on a road signed 40 km/h? The game lets vehicles drive twice the speed on its signs. It is the game's own behaviour, not a mod. AVO matches speeds to the road signs, so it reads 40 there.
 - Can I choose the vehicles of a single building? No, the values belong to the vehicle type and count everywhere.
 
 ## Languages
@@ -77,19 +80,17 @@ AI Disclaimer: With release of Advanced Vehicle Options evo 1.0.0, parts of this
 	<!--Link to the forum post where the mod can be discussed-->
 	<ForumLink Value="https://forum.paradoxplaza.com/forum/threads/advanced-vehicle-options-evo-support.1956394/" />
 	<!--Version of the mod-->
-	<ModVersion Value="1.0.0" />
+	<ModVersion Value="1.1.0" />
 	<!--Recommended version of the base game to use the mod-->
 	<GameVersion Value="1.7.*" />
 	<!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
 	<ChangeLog>
-First release.
-- Edit speed, acceleration, braking, turning, capacity, spawning, colours, goods, suspension, size class, road wear, noise and air pollution of every vehicle.
-- Values for all cities or for one city only, export and import, automatic backups.
-- Built in: realistic values, and workshop vehicles at the game's standard.
-- "Show next in the city", "Show in AVO" in the info panel, a small window and keys for the list.
-- 23 languages.
+- Speeds match the road signs: the game's speed signs show half the speed vehicles drive (sign 40 km/h = 80 km/h in the game). AVO now shows all speeds at the scale of the signs, an "i" next to the max speed explains it. The option "Match speeds to road signs" switches back. Stored values stay the same, but a number you noted before is now twice as fast if you type it again.
+- Small window: speed limit of the lane next to the speed, "Vehicle driving at 30 km/h, allowed 40 km/h".
+- Realistic values follow the signs: calmer acceleration and braking, realistic max speeds where the game is faster than reality. Apply them again to get the new values.
+- Log lines to check speed reports.
 
-AI Disclaimer: With release of Advanced Vehicle Options evo 1.0.0, parts of this mod have been co-authored by Anthropic Claude. All commits are reviewed, confirmed and tested by myself on my own machine/in my local environment. The preview image and the icons of the passenger, subway and tram cars were drawn with Microsoft Copilot and adjusted with the help of Anthropic Claude.
+AI Disclaimer: With release of Advanced Vehicle Options evo 1.1.0, parts of this mod have been co-authored by Anthropic Claude. All commits are reviewed, confirmed and tested by myself on my own machine/in my local environment. The preview image and the icons of the passenger, subway and tram cars were drawn with Microsoft Copilot and adjusted with the help of Anthropic Claude.
 	</ChangeLog>
 	<!--External link, can be set multiple times. supported types are "discord", "github", "youtube", "twitch", "twitter", "x", "paypal", "patreon", "buymeacoffee", "kofi", "crowdin", "gitlab", "gofundme", "bluesky"-->
 	<ExternalLink Type="github" Url="https://github.com/CityGecko/CS2-AdvancedVehicleOptions" />

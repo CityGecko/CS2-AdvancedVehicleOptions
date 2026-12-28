@@ -10,16 +10,16 @@
 "LOCATE","Mostrar o próximo na cidade"
 "STATE_DRIVING","Veículo circulando a {0}"
 "STATE_LIMIT",", permitido {0}"
-"SPEED_INFO_SIGNS","Velocidades como nos sinais: os sinais de velocidade do jogo mostram metade da velocidade real dos veículos. O AVO mostra todas as velocidades na escala dos sinais.
+"SPEED_INFO_SIGNS","Velocidades de acordo com os sinais: os sinais de velocidade do jogo mostram metade da velocidade real dos veículos. O AVO mostra todas as velocidades na escala dos sinais.
 
 Exemplo: numa estrada sinalizada a {0}, os carros andam até {1} no jogo. Um camião mostrado com {2} anda até {3}.
 
-Página de opções: ""Velocidades como nos sinais""."
+Página de opções: ""Ajustar velocidades aos sinais""."
 "SPEED_INFO_GAME","As velocidades são os valores próprios do jogo. Os sinais de velocidade do jogo mostram metade deles.
 
 Exemplo: numa estrada sinalizada a {0}, os carros andam até {1} no jogo.
 
-Para ver as velocidades como nos sinais, marque ""Velocidades como nos sinais"" na página de opções."
+Para ver as velocidades como nos sinais, marque ""Ajustar velocidades aos sinais"" na página de opções."
 "STATE_PARKED","Veículo estacionado"
 "STATE_STOPPED","Veículo parado"
 "IN_CITY","Na cidade: {0} em circulação, {1} estacionados"
@@ -260,7 +260,7 @@ Desmarcado: a janela do AVO mantém o seu tamanho."
 Desmarcado: abre a janela grande com todos os valores."
 "OPTION_CATEGORIES_ALPHABETICAL_DESC","Marcado: Ordena alfabeticamente a lista de categorias da janela do AVO.
 Desmarcado: a ordem do AVO para Cities: Skylines (cidadãos, indústrias, serviços da cidade, transporte público, carga ao lado de passageiros)."
-"OPTION_SPEEDS_AS_ON_SIGNS","Velocidades como nos sinais"
+"OPTION_SPEEDS_AS_ON_SIGNS","Ajustar velocidades aos sinais"
 "OPTION_SPEEDS_AS_ON_SIGNS_DESC","Marcado: o AVO mostra todas as velocidades na escala dos sinais de velocidade do jogo. Os sinais mostram metade da velocidade dos veículos: numa estrada sinalizada a 40 km/h, os carros andam até 80 km/h.
 Desmarcado: os valores próprios do jogo.
 Só muda a apresentação, os valores guardados ficam iguais."
