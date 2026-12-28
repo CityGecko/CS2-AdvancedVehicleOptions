@@ -8,7 +8,7 @@ import { useLocalization } from "cs2/l10n";
 import { getModule } from "cs2/modding";
 import { Button, FloatingButton, Panel, Scrollable, Tooltip } from "cs2/ui";
 import buttonIcon from "images/avo-button.png";
-import { categoryIcon, cityValues$, ConfirmButton, converterFor, FIELD_HINT, FIELD_TEXT, fieldText, format, GROUP, useGoodName, useText, VehicleIcon } from "./shared";
+import { categoryIcon, cityValues$, ConfirmButton, converterFor, FIELD_HINT, FIELD_TEXT, fieldText, format, GROUP, SpeedInfo, useGoodName, useText, VehicleIcon } from "./shared";
 import { TransferPanel } from "./transfer-panel";
 import { useUnits } from "./units";
 import styles from "./avo-window.module.scss";
@@ -622,10 +622,12 @@ const VehicleInfo = (props: { d: Details }) => {
     const d = props.d;
     const units = useUnits();
     const pos = useLocatePos(d.name);
-    const [statePrefab, state, kmh, status] = useValue(locateState$).split(" ");
+    const [statePrefab, state, kmh, status, limit] = useValue(locateState$).split(" ");
+    // Speed limit of the lane (0 = none known, e.g. in the air); doubled on an emergency drive, as in the game.
+    const limitText = Number(limit) > 0 ? t("STATE_LIMIT", ", allowed {0}", units.speedLabel(Number(limit))) : "";
     const motion =
         state === "driving"
-            ? t("STATE_DRIVING", "Vehicle driving at {0}", units.speedLabel(Number(kmh)))
+            ? t("STATE_DRIVING", "Vehicle driving at {0}", units.speedLabel(Number(kmh))) + limitText
             : state === "parked"
             ? t("STATE_PARKED", "Vehicle parked")
             : t("STATE_STOPPED", "Vehicle stopped");
@@ -895,8 +897,8 @@ const FieldRow = (props: { vehicle: string; category: string; field: Field; lock
     const unit = converter ? converter.unit : field.unitKey ? t(field.unitKey, field.unit) : field.unit;
     const show = converter ? converter.format : format;
     const [text, setText] = useState(show(f.value));
-    // New value from the game (after apply, another vehicle or another unit): show it.
-    useEffect(() => setText(show(f.value)), [props.vehicle, f.value, unit]);
+    // New value from the game (after apply, another vehicle, another unit or the option "Speeds as on the signs"): show it.
+    useEffect(() => setText(show(f.value)), [props.vehicle, f.value, unit, converter]);
     const commit = () => {
         const typed = text.trim();
         if (typed === show(f.value)) {
@@ -930,7 +932,10 @@ const FieldRow = (props: { vehicle: string; category: string; field: Field; lock
                     }}
                 />
             )}
-            <div className={styles.unit}>{unit}</div>
+            <div className={styles.unit}>
+                {unit}
+                {f.key === "MaxSpeed" ? <SpeedInfo /> : null}
+            </div>
             <div
                 className={f.changed ? styles.defaultValueLink : styles.defaultValue}
                 onClick={() => f.changed && !props.locked && trigger(GROUP, "setField", props.vehicle, f.key, "")}
@@ -1343,5 +1348,14 @@ const StatusLine = (props: { transfer: boolean; question: string }) => {
             : key === "DELETED"
             ? t("STATUS_DELETED", "File deleted.")
             : message;
+    if (key === "SPEED_HIGH") {
+        // Blue: only a note, the value is set.
+        return (
+            <div className={`${styles.status} ${styles.statusInfo}`}>
+                {t("STATUS_SPEED_HIGH", "The typed speed is more than 1.5 times the game's value. Please read the \"i\" next to the speed.")}
+            </div>
+        );
+    }
+
     return <div className={styles.status}>{text}</div>;
 };

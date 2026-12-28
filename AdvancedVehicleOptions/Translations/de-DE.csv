@@ -8,7 +8,18 @@
 "RESET_VEHICLE","Standardwerte"
 "LOCATE_POS","{0} von {1}"
 "LOCATE","Nächstes in der Stadt zeigen"
-"STATE_DRIVING","Fahrzeug fährt mit {0}"
+"STATE_DRIVING","Fahrzeug fährt {0}"
+"STATE_LIMIT",", erlaubt {0}"
+"SPEED_INFO_SIGNS","Geschwindigkeiten wie auf den Schildern: Die Tempo-Schilder des Spiels zeigen die Hälfte des Tempos, das die Fahrzeuge wirklich fahren. AVO zeigt alle Geschwindigkeiten im Maßstab der Schilder.
+
+Beispiel: Auf einer Straße mit Schild {0} fahren Autos im Spiel bis zu {1}. Ein Lkw mit angezeigten {2} fährt bis zu {3}.
+
+Optionsseite: „Geschwindigkeiten wie auf den Schildern“."
+"SPEED_INFO_GAME","Die Geschwindigkeiten sind die eigenen Werte des Spiels. Die Tempo-Schilder des Spiels zeigen die Hälfte davon.
+
+Beispiel: Auf einer Straße mit Schild {0} fahren Autos im Spiel bis zu {1}.
+
+Um die Geschwindigkeiten wie auf den Schildern zu sehen, auf der Optionsseite „Geschwindigkeiten wie auf den Schildern“ anhaken."
 "STATE_PARKED","Fahrzeug geparkt"
 "STATE_STOPPED","Fahrzeug steht"
 "IN_CITY","In der Stadt: {0} fahrend, {1} geparkt"
@@ -62,6 +73,7 @@
 "STATUS_CITY_ON","Diese Stadt hat jetzt eigene Werte, zu Beginn eine Kopie der Werte für alle Städte. Sie werden beim Speichern der Stadt gesichert."
 "STATUS_CITY_OFF","Diese Stadt nutzt wieder die Werte für alle Städte."
 "STATUS_DELETED","Datei gelöscht."
+"STATUS_SPEED_HIGH","Die eingegebene Geschwindigkeit ist mehr als 1,5-mal so hoch wie der Wert des Spiels. Bitte das „i“ neben der Geschwindigkeit lesen."
 "GROUP_DRIVING","Fahren"
 "GROUP_PROPERTIES","Eigenschaften"
 "GROUP_SUSPENSION","Federung"
@@ -248,6 +260,10 @@ Nicht angehakt: Das AVO-Fenster behält seine Größe."
 Nicht angehakt: Es öffnet sich groß mit allen Werten."
 "OPTION_CATEGORIES_ALPHABETICAL_DESC","Angehakt: Sortiert die Kategorienliste im AVO-Fenster alphabetisch nach Namen.
 Nicht angehakt: die Reihenfolge von AVO für Cities: Skylines (Bürger, Industrie, städtische Dienste, öffentlicher Verkehr, Fracht neben Passagieren)."
+"OPTION_SPEEDS_AS_ON_SIGNS","Geschwindigkeiten wie auf den Schildern"
+"OPTION_SPEEDS_AS_ON_SIGNS_DESC","Angehakt: AVO zeigt alle Geschwindigkeiten im Maßstab der Tempo-Schilder des Spiels. Die Schilder zeigen die Hälfte des Tempos, das die Fahrzeuge fahren: Auf einer Straße mit Schild 40 km/h fahren Autos bis zu 80 km/h.
+Nicht angehakt: die eigenen Werte des Spiels.
+Nur die Anzeige ändert sich, die gespeicherten Werte bleiben gleich."
 "OPTION_VALUES_GROUP","Automatische Sicherung"
 "OPTION_MODS_GROUP","Fahrzeuge aus Mods"
 "OPTION_LOG_GROUP","Log"

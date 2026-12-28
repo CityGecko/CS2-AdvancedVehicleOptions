@@ -5,7 +5,7 @@
 import { useEffect, useState } from "react";
 import { bindValue } from "cs2/api";
 import { useLocalization } from "cs2/l10n";
-import { Button } from "cs2/ui";
+import { Button, Tooltip } from "cs2/ui";
 import { Converter, useUnits } from "./units";
 import styles from "./avo-window.module.scss";
 import passengerWagonIcon from "images/passenger-wagon.png";
@@ -176,6 +176,26 @@ export const useText = () => {
 export const format = (value: number) => (Math.round(value * 100) / 100).toString();
 
 /** Fields whose unit follows the game's options; null for all others. */
+/**
+ * Small "i" next to a speed: the game's speed signs show half the speed vehicles drive, and whether AVO shows the signs'
+ * scale or the game's values (option "Speeds as on the signs").
+ */
+export const SpeedInfo = () => {
+    const t = useText();
+    const { signScale, signLabel, gameLabel } = useUnits();
+    // Examples in the player's unit: a small road (80 km/h in the game, sign 40 km/h, 25 or 30 mph) and a truck (180).
+    const road = [signLabel(80), gameLabel(80)];
+    const text = signScale
+        ? t("SPEED_INFO_SIGNS", "Speeds as on the signs: the speed signs of the game show half the speed vehicles really drive. AVO shows all speeds at the scale of the signs.\n\nExample: on a road signed {0}, cars drive up to {1} in the game. A truck shown with {2} drives up to {3}.\n\nOptions page: \"Speeds as on the signs\".", ...road, signLabel(180), gameLabel(180))
+        : t("SPEED_INFO_GAME", "Speeds are the game's own values. The speed signs of the game show half of them.\n\nExample: on a road signed {0}, cars drive up to {1} in the game.\n\nTo see speeds as on the signs, tick \"Speeds as on the signs\" on the options page.", ...road);
+    return (
+        // React tooltips do not break at "\n": one line per <div>, an empty line as space.
+        <Tooltip tooltip={<div>{text.split("\n").map((line, i) => <div key={i} style={line ? undefined : { height: "8rem" }}>{line}</div>)}</div>}>
+            <div className={styles.speedInfo}>i</div>
+        </Tooltip>
+    );
+};
+
 export const converterFor = (units: ReturnType<typeof useUnits>, key: string): Converter | null =>
     key === "MaxSpeed" ? units.speed : key === "Acceleration" || key === "Braking" ? units.acceleration : null;
 

@@ -104,6 +104,13 @@ namespace AdvancedVehicleOptions
         [SettingsUISection(kSection, kWindowGroup)]
         public bool CategoriesAlphabetical { get; set; }
 
+        /// <summary>
+        /// Speeds in AVO at the scale of the game's speed signs: the signs show half the speed the vehicles drive
+        /// (EU_Speedlimit40 = 80 km/h). Only the display and the input change; files and the savegame keep the game's values.
+        /// </summary>
+        [SettingsUISection(kSection, kWindowGroup)]
+        public bool SpeedsAsOnSigns { get; set; } = true;
+
         [SettingsUISection(kSection, kWindowGroup)]
         public bool MinimizeOnLocate { get; set; } = true;
 

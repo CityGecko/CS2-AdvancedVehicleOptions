@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.0 - not published yet
+
+- Speeds as on the signs: the speed signs of the game show half the speed vehicles drive (a road signed 40 km/h lets cars drive 80 km/h). AVO now shows all speeds at the scale of the signs, in mph following the game's North American signs. A small "i" next to each speed explains it. The option "Speeds as on the signs" switches back to the game's own values. Only the display changes: stored values, exported files and savegames stay the same. If you type a number you noted before this version, it is now twice as fast; a blue note appears when a typed speed is more than 1.5 times the game's value.
+- The vehicle shown in the city: speed limit of its lane next to its speed, for example "Vehicle driving at 72 km/h (limit 70 km/h)". It is the limit the game uses, also when traffic signs or mods like Road Builder set it; doubled on an emergency drive, as in the game. Cars, buses, trucks, trains, trams, subways and ships.
+- Log line when the shown vehicle is clearly faster than its lane allows.
+- Realistic values: the speeds are now meant as on the signs (a truck at 90 drives like a real truck on a road signed 90). Up to 1.0.0 they made vehicles half as fast as real ones. Apply the realistic values again to get the new speeds.
+- Log after loading a city: speed limits of all lanes compared with their roads, the speed of every road and track, and the value of every speed sign.
+
 ## 1.0.0 - 2026-12-22, first release
 
 The vehicle editor known from Cities: Skylines, written new for Cities: Skylines II. For game version 1.7.

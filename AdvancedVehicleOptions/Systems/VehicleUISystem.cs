@@ -28,6 +28,10 @@ namespace AdvancedVehicleOptions.Systems
         private ValueBinding<bool> m_CityValues;
         private ValueBinding<bool> m_SyncParts;
         private ValueBinding<bool> m_Alphabetical;
+        private ValueBinding<bool> m_SignScale;
+        private ValueBinding<bool> m_NorthAmericanSigns;
+        private Entity m_LoggedTheme;
+        private bool m_ThemeNorthAmerican;
         private ValueBinding<int> m_ButtonLocation;
         private ValueBinding<bool> m_Small;
         private ValueBinding<bool> m_DockInfo;
@@ -60,6 +64,10 @@ namespace AdvancedVehicleOptions.Systems
             AddBinding(m_CityValues = new ValueBinding<bool>(kGroup, "cityValues", false));
             AddBinding(m_ButtonLocation = new ValueBinding<int>(kGroup, "buttonLocation", (int)(Mod.Settings?.ButtonLocation ?? Setting.ButtonPlace.TopLeft)));
             AddBinding(m_Alphabetical = new ValueBinding<bool>(kGroup, "categoriesAlphabetical", Mod.Settings?.CategoriesAlphabetical ?? false));
+            // Also used by the info panel section and the small window, so it is updated while the window is closed.
+            AddBinding(m_SignScale = new ValueBinding<bool>(kGroup, "speedsAsOnSigns", Mod.Settings?.SpeedsAsOnSigns ?? true));
+            // mph as on the signs: the North American theme has mph signs with uneven steps, the European one km/h signs.
+            AddBinding(m_NorthAmericanSigns = new ValueBinding<bool>(kGroup, "northAmericanSigns", false));
             AddBinding(m_SyncParts = new ValueBinding<bool>(kGroup, "syncParts", Mod.Settings?.SyncParts ?? true));
             AddBinding(new TriggerBinding<bool, string>(kGroup, "setSyncParts", (on, engine) =>
             {
@@ -231,6 +239,8 @@ namespace AdvancedVehicleOptions.Systems
 
             // The button can move while the window is closed.
             m_ButtonLocation.Update((int)(Mod.Settings?.ButtonLocation ?? Setting.ButtonPlace.TopLeft));
+            m_SignScale.Update(Mod.Settings?.SpeedsAsOnSigns ?? true);
+            m_NorthAmericanSigns.Update(NorthAmericanTheme());
             if (!m_WindowOpen.value)
             {
                 return;
@@ -276,11 +286,42 @@ namespace AdvancedVehicleOptions.Systems
             m_Details.Update();
         }
 
+        /// <summary>
+        /// Theme of the city (Europe or North America): decides which speed signs the game puts up. Its name is written to
+        /// the log once per theme, so a theme from a mod with another name can be checked.
+        /// </summary>
+        private bool NorthAmericanTheme()
+        {
+            Entity theme = World.GetOrCreateSystemManaged<Game.City.CityConfigurationSystem>().defaultTheme;
+            if (theme == Entity.Null) return false;
+            if (theme == m_LoggedTheme) return m_ThemeNorthAmerican;
+            string name = World.GetOrCreateSystemManaged<Game.Prefabs.PrefabSystem>().GetPrefabName(theme) ?? string.Empty;
+            m_ThemeNorthAmerican = name.StartsWith("NA", StringComparison.Ordinal) || name.IndexOf("North America", StringComparison.OrdinalIgnoreCase) >= 0;
+            m_LoggedTheme = theme;
+            Mod.log.Info($"Theme of the city: {name} - speeds in mph follow the {(m_ThemeNorthAmerican ? "North American mph signs" : "km/h signs, converted to mph")}");
+            return m_ThemeNorthAmerican;
+        }
+
+        /// <summary>
+        /// A maximum speed more than 1.5 times the game's: perhaps a number from before AVO showed speeds as on the signs
+        /// (typed 180 for a truck that drives 180 in the game, now 360). Only a note, the value is set.
+        /// </summary>
+        private bool SpeedVeryHigh(string name, string field)
+        {
+            if (field != nameof(VehicleValueEntry.MaxSpeed)) return false;
+            VehicleValueEntry current = m_Values.GetValues(name, vanilla: false);
+            VehicleValueEntry vanilla = m_Values.GetValues(name, vanilla: true);
+            if (current == null || vanilla == null) return false;
+            float now = VehicleValueSystem.ReadNumber(current, field);
+            float game = VehicleValueSystem.ReadNumber(vanilla, field);
+            return !float.IsNaN(now) && !float.IsNaN(game) && game > 0f && now > game * 1.5f;
+        }
+
         private void SetField(string name, string field, string value)
         {
             bool sync = Mod.Settings?.SyncParts ?? true;
             string error = m_Values.SetField(name, sync && VehicleValueSystem.IsSyncField(field) ? SyncedParts(name) : null, field, value);
-            m_Message.Update(error == null ? string.Empty : "!" + error);
+            m_Message.Update(error != null ? "!" + error : SpeedVeryHigh(name, field) ? "SPEED_HIGH" : string.Empty);
             if (error != null)
             {
                 Mod.log.Info($"Window: {name}.{field} = '{value}' not set: {error}");
@@ -508,6 +549,7 @@ namespace AdvancedVehicleOptions.Systems
             }
 
             string state;
+            float limit = 0f;
             if (EntityManager.HasComponent<Game.Vehicles.ParkedCar>(v) || EntityManager.HasComponent<Game.Vehicles.ParkedTrain>(v))
             {
                 state = "parked 0";
@@ -516,13 +558,88 @@ namespace AdvancedVehicleOptions.Systems
             {
                 float kmh = Unity.Mathematics.math.length(EntityManager.GetComponentData<Game.Objects.Moving>(v).m_Velocity) * 3.6f;
                 state = kmh < 1f ? "stopped 0" : $"driving {kmh:0}";
+                limit = LaneSpeedLimit(v, out Entity lane, out float roadLimit) * 3.6f;
+                if (limit > 0f && kmh > limit * 1.05f + 2f) LogTooFast(v, lane, kmh, limit, roadLimit * 3.6f);
             }
             else
             {
                 state = "stopped 0";
             }
 
-            m_LocateState.Update($"{m_ShownPrefab} {state} {(state.StartsWith("parked") ? "-" : VehicleStatus(v))}");
+            string status = state.StartsWith("parked") ? "-" : VehicleStatus(v);
+            m_LocateState.Update($"{m_ShownPrefab} {state} {status} {limit:0}");
+        }
+
+        /// <summary>
+        /// Speed limit of the lane the vehicle drives on, in m/s, as the game uses it (0 = none, e.g. in the air or on a parking lane).
+        /// Cars: the lane's limit (traffic signs and mods like Road Builder included), doubled on an emergency drive as in
+        /// VehicleUtils.GetSpeedLimitFactor. Trains, trams and subways: the track's limit. roadLimit = the lane's default limit (without signs).
+        /// </summary>
+        private float LaneSpeedLimit(Entity v, out Entity lane, out float roadLimit)
+        {
+            lane = Entity.Null;
+            roadLimit = 0f;
+            if (EntityManager.HasComponent<Game.Vehicles.CarCurrentLane>(v))
+            {
+                lane = EntityManager.GetComponentData<Game.Vehicles.CarCurrentLane>(v).m_Lane;
+                if (!EntityManager.HasComponent<Game.Net.CarLane>(lane)) return 0f;
+                Game.Net.CarLane carLane = EntityManager.GetComponentData<Game.Net.CarLane>(lane);
+                roadLimit = carLane.m_DefaultSpeedLimit;
+                float factor = EntityManager.HasComponent<Game.Vehicles.Car>(v)
+                    ? Game.Vehicles.VehicleUtils.GetSpeedLimitFactor(EntityManager.GetComponentData<Game.Vehicles.Car>(v))
+                    : 1f;
+                return carLane.m_SpeedLimit * factor;
+            }
+
+            if (EntityManager.HasComponent<Game.Vehicles.TrainCurrentLane>(v))
+            {
+                lane = EntityManager.GetComponentData<Game.Vehicles.TrainCurrentLane>(v).m_Front.m_Lane;
+                if (!EntityManager.HasComponent<Game.Net.TrackLane>(lane)) return 0f;
+                roadLimit = EntityManager.GetComponentData<Game.Net.TrackLane>(lane).m_SpeedLimit;
+                return roadLimit;
+            }
+
+            if (EntityManager.HasComponent<Game.Vehicles.WatercraftCurrentLane>(v))
+            {
+                lane = EntityManager.GetComponentData<Game.Vehicles.WatercraftCurrentLane>(v).m_Lane;
+                if (!EntityManager.HasComponent<Game.Net.CarLane>(lane)) return 0f;
+                Game.Net.CarLane waterLane = EntityManager.GetComponentData<Game.Net.CarLane>(lane);
+                roadLimit = waterLane.m_DefaultSpeedLimit;
+                return waterLane.m_SpeedLimit;
+            }
+
+            return 0f;
+        }
+
+        /// <summary>Lanes already logged for the shown vehicle, so a fast car on one lane gives one log line, not four a second.</summary>
+        private readonly HashSet<Entity> m_TooFastLogged = new HashSet<Entity>();
+        private Entity m_TooFastVehicle;
+
+        /// <summary>Log line when the shown vehicle is clearly faster than its lane allows (for reports like "faster than the road").</summary>
+        private void LogTooFast(Entity v, Entity lane, float kmh, float limit, float roadLimit)
+        {
+            if (m_TooFastVehicle != v)
+            {
+                m_TooFastVehicle = v;
+                m_TooFastLogged.Clear();
+            }
+
+            if (!m_TooFastLogged.Add(lane)) return;
+            string road = "?";
+            if (EntityManager.HasComponent<Game.Common.Owner>(lane))
+            {
+                Entity owner = EntityManager.GetComponentData<Game.Common.Owner>(lane).m_Owner;
+                if (EntityManager.HasComponent<Game.Prefabs.PrefabRef>(owner))
+                {
+                    Entity prefab = EntityManager.GetComponentData<Game.Prefabs.PrefabRef>(owner).m_Prefab;
+                    road = World.GetExistingSystemManaged<Game.Prefabs.PrefabSystem>().GetPrefabName(prefab);
+                }
+            }
+
+            bool emergency = EntityManager.HasComponent<Game.Vehicles.Car>(v)
+                && (EntityManager.GetComponentData<Game.Vehicles.Car>(v).m_Flags & Game.Vehicles.CarFlags.Emergency) != 0;
+            Mod.log.Info($"Faster than the lane: {m_ShownPrefab} {v} drives {kmh:0} km/h, lane {lane} allows {limit:0} km/h"
+                + $" (default of the lane {roadLimit:0} km/h{(emergency ? ", emergency drive: limit doubled" : string.Empty)}), on {road}");
         }
 
         /// <summary>Removes the vehicle the pin showed; the next pin click goes on from its place in the list.</summary>

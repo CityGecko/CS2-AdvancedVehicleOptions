@@ -9,6 +9,17 @@
 "LOCATE_POS","{0} de {1}"
 "LOCATE","Siguiente en la ciudad"
 "STATE_DRIVING","Vehículo circulando a {0}"
+"STATE_LIMIT",", permitido {0}"
+"SPEED_INFO_SIGNS","Velocidades como en las señales: las señales de velocidad del juego muestran la mitad de la velocidad real de los vehículos. AVO muestra todas las velocidades a la escala de las señales.
+
+Ejemplo: en una calle señalizada a {0}, los coches circulan hasta {1} en el juego. Un camión mostrado con {2} circula hasta {3}.
+
+Página de opciones: «Velocidades como en las señales»."
+"SPEED_INFO_GAME","Las velocidades son los valores propios del juego. Las señales de velocidad del juego muestran la mitad.
+
+Ejemplo: en una calle señalizada a {0}, los coches circulan hasta {1} en el juego.
+
+Para ver las velocidades como en las señales, marca «Velocidades como en las señales» en la página de opciones."
 "STATE_PARKED","Vehículo aparcado"
 "STATE_STOPPED","Vehículo detenido"
 "IN_CITY","En la ciudad: {0} circulando, {1} aparcados"
@@ -62,6 +73,7 @@
 "STATUS_CITY_ON","Esta ciudad tiene ahora valores propios, que empiezan como copia de los valores para todas las ciudades. Se guardan al guardar la ciudad."
 "STATUS_CITY_OFF","Esta ciudad vuelve a usar los valores para todas las ciudades."
 "STATUS_DELETED","Archivo eliminado."
+"STATUS_SPEED_HIGH","La velocidad introducida supera 1,5 veces el valor del juego. Lee la «i» junto a la velocidad."
 "GROUP_DRIVING","Conducción"
 "GROUP_PROPERTIES","Propiedades"
 "GROUP_SUSPENSION","Suspensión"
@@ -248,6 +260,10 @@ Sin marcar: la ventana de AVO mantiene su tamaño."
 Sin marcar: se abre la ventana grande con todos los valores."
 "OPTION_CATEGORIES_ALPHABETICAL_DESC","Marcado: Ordena alfabéticamente la lista de categorías de la ventana de AVO.
 Sin marcar: el orden de AVO para Cities: Skylines (ciudadanos, industrias, servicios de la ciudad, transporte público, mercancías junto a pasajeros)."
+"OPTION_SPEEDS_AS_ON_SIGNS","Velocidades como en las señales"
+"OPTION_SPEEDS_AS_ON_SIGNS_DESC","Marcado: AVO muestra todas las velocidades a la escala de las señales de velocidad del juego. Las señales muestran la mitad de la velocidad de los vehículos: en una calle señalizada a 40 km/h, los coches circulan hasta 80 km/h.
+Sin marcar: los valores propios del juego.
+Solo cambia la visualización, los valores guardados no cambian."
 "OPTION_VALUES_GROUP","Copia de seguridad automática"
 "OPTION_MODS_GROUP","Vehículos de mods"
 "OPTION_LOG_GROUP","Registro"

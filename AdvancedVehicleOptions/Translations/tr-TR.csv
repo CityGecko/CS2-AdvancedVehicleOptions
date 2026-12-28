@@ -9,6 +9,17 @@
 "LOCATE_POS","{0} / {1}"
 "LOCATE","Şehirde sonrakini göster"
 "STATE_DRIVING","Araç {0} hızla gidiyor"
+"STATE_LIMIT",", izin verilen {0}"
+"SPEED_INFO_SIGNS","Hızlar tabelalardaki gibi: oyunun hız sınırı tabelaları araçların gerçekte gittiği hızın yarısını gösterir. AVO tüm hızları tabelaların ölçeğinde gösterir.
+
+Örnek: {0} tabelalı bir yolda arabalar oyunda {1}'ye kadar gider. {2} olarak gösterilen bir kamyon {3}'ye kadar gider.
+
+Seçenekler sayfası: ""Hızlar tabelalardaki gibi""."
+"SPEED_INFO_GAME","Hızlar oyunun kendi değerleridir. Oyunun hız sınırı tabelaları bunların yarısını gösterir.
+
+Örnek: {0} tabelalı bir yolda arabalar oyunda {1}'ye kadar gider.
+
+Hızları tabelalardaki gibi görmek için seçenekler sayfasında ""Hızlar tabelalardaki gibi"" seçeneğini işaretleyin."
 "STATE_PARKED","Araç park hâlinde"
 "STATE_STOPPED","Araç duruyor"
 "IN_CITY","Şehirde: {0} seyir hâlinde, {1} park hâlinde"
@@ -62,6 +73,7 @@
 "STATUS_CITY_ON","Bu şehrin artık kendi değerleri var; başlangıçta tüm şehirler için geçerli değerlerin kopyasıdır. Şehir kaydedildiğinde saklanır."
 "STATUS_CITY_OFF","Bu şehir yine tüm şehirler için geçerli değerleri kullanıyor."
 "STATUS_DELETED","Dosya silindi."
+"STATUS_SPEED_HIGH","Girilen hız, oyunun değerinin 1,5 katından fazla. Lütfen hızın yanındaki ""i"" bilgisini okuyun."
 "GROUP_DRIVING","Sürüş"
 "GROUP_PROPERTIES","Özellikler"
 "GROUP_SUSPENSION","Süspansiyon"
@@ -248,6 +260,10 @@
 İşaretsiz: tüm değerlerin bulunduğu büyük pencere açılır."
 "OPTION_CATEGORIES_ALPHABETICAL_DESC","İşaretli: AVO penceresindeki kategori listesini ada göre alfabetik sıralar.
 İşaretsiz: Cities: Skylines için AVO'nun sırası (vatandaşlar, sanayi, şehir hizmetleri, toplu taşıma, yolcunun yanında yük)."
+"OPTION_SPEEDS_AS_ON_SIGNS","Hızlar tabelalardaki gibi"
+"OPTION_SPEEDS_AS_ON_SIGNS_DESC","İşaretli: AVO tüm hızları oyunun hız sınırı tabelalarının ölçeğinde gösterir. Tabelalar araçların gittiği hızın yarısını gösterir: 40 km/h tabelalı bir yolda arabalar 80 km/h'ye kadar gider.
+İşaretsiz: oyunun kendi değerleri.
+Yalnızca gösterim değişir, kaydedilen değerler aynı kalır."
 "OPTION_VALUES_GROUP","Otomatik yedekleme"
 "OPTION_MODS_GROUP","Mod araçları"
 "OPTION_LOG_GROUP","Günlük"

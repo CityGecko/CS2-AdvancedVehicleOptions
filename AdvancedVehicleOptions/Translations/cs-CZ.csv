@@ -9,6 +9,17 @@
 "LOCATE_POS","{0} z {1}"
 "LOCATE","Ukázat další ve městě"
 "STATE_DRIVING","Vozidlo jede {0}"
+"STATE_LIMIT",", povoleno {0}"
+"SPEED_INFO_SIGNS","Rychlosti jako na značkách: rychlostní značky hry ukazují polovinu rychlosti, kterou vozidla skutečně jezdí. AVO ukazuje všechny rychlosti v měřítku značek.
+
+Příklad: na silnici se značkou {0} jezdí auta ve hře až {1}. Nákladní auto zobrazené s {2} jede až {3}.
+
+Stránka možností: „Rychlosti jako na značkách“."
+"SPEED_INFO_GAME","Rychlosti jsou vlastní hodnoty hry. Rychlostní značky hry ukazují jejich polovinu.
+
+Příklad: na silnici se značkou {0} jezdí auta ve hře až {1}.
+
+Chcete-li vidět rychlosti jako na značkách, zaškrtněte na stránce možností „Rychlosti jako na značkách“."
 "STATE_PARKED","Vozidlo je zaparkované"
 "STATE_STOPPED","Vozidlo stojí"
 "IN_CITY","Ve městě: jedoucí {0}, zaparkovaná {1}"
@@ -62,6 +73,7 @@
 "STATUS_CITY_ON","Toto město má nyní vlastní hodnoty, na začátku jako kopii hodnot pro všechna města. Uloží se při uložení města."
 "STATUS_CITY_OFF","Toto město opět používá hodnoty pro všechna města."
 "STATUS_DELETED","Soubor smazán."
+"STATUS_SPEED_HIGH","Zadaná rychlost je víc než 1,5násobek hodnoty hry. Přečtěte si „i“ vedle rychlosti."
 "GROUP_DRIVING","Jízda"
 "GROUP_PROPERTIES","Vlastnosti"
 "GROUP_SUSPENSION","Odpružení"
@@ -248,6 +260,10 @@ Nezaškrtnuto: okno AVO si ponechá svou velikost."
 Nezaškrtnuto: otevře se velké okno se všemi hodnotami."
 "OPTION_CATEGORIES_ALPHABETICAL_DESC","Zaškrtnuto: Seřadí seznam kategorií v okně AVO abecedně podle názvu.
 Nezaškrtnuto: pořadí z AVO pro Cities: Skylines (občané, průmysl, městské služby, veřejná doprava, náklad vedle cestujících)."
+"OPTION_SPEEDS_AS_ON_SIGNS","Rychlosti jako na značkách"
+"OPTION_SPEEDS_AS_ON_SIGNS_DESC","Zaškrtnuto: AVO ukazuje všechny rychlosti v měřítku rychlostních značek hry. Značky ukazují polovinu rychlosti, kterou vozidla jezdí: na silnici se značkou 40 km/h jezdí auta až 80 km/h.
+Nezaškrtnuto: vlastní hodnoty hry.
+Mění se jen zobrazení, uložené hodnoty zůstávají stejné."
 "OPTION_VALUES_GROUP","Automatická záloha"
 "OPTION_MODS_GROUP","Vozidla z modů"
 "OPTION_LOG_GROUP","Protokol"

@@ -23,7 +23,13 @@ namespace AdvancedVehicleOptions.Systems
         /// <summary>Cargo a van carries at most; trucks and semi-trailers of the game start at 20 t, its vans have 4 t.</summary>
         private const int MaxVanCargo = 8000;
 
-        /// <summary>Real values in km/h, m/s², m/s² - or null if the vehicle keeps the game's values.</summary>
+        /// <summary>
+        /// The game's speed signs show half the speed the vehicles may drive (EU_Speedlimit40 = 80 km/h). The real speeds
+        /// below are meant as on the signs, so a truck at 90 drives next to cars on a road signed 90 as in reality.
+        /// </summary>
+        private const float GameKmhPerSignKmh = 2f;
+
+        /// <summary>Real values in km/h (as on the signs), m/s², m/s² - or null if the vehicle keeps the game's values.</summary>
         private static (float speed, float acceleration, float braking)? RealisticValues(VehicleInfo info, ValueSnapshot o)
         {
             if (o.HasCar)
@@ -94,7 +100,7 @@ namespace AdvancedVehicleOptions.Systems
 
                 VehicleValueEntry game = ReadEntry(info.Name, original, null, true);
                 var entry = new VehicleValueEntry { Name = info.Name };
-                SetIfLower(entry, game, nameof(VehicleValueEntry.MaxSpeed), values.Value.speed);
+                SetIfLower(entry, game, nameof(VehicleValueEntry.MaxSpeed), values.Value.speed * GameKmhPerSignKmh);
                 // On the road half way to the real values: the full ones cost too much traffic flow (measured, see the document).
                 bool road = original.HasCar;
                 SetIfLower(entry, game, nameof(VehicleValueEntry.Acceleration), values.Value.acceleration, road);

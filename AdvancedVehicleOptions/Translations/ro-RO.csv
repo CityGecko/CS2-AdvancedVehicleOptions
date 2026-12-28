@@ -9,6 +9,17 @@
 "LOCATE_POS","{0} din {1}"
 "LOCATE","Arată următorul în oraș"
 "STATE_DRIVING","Vehiculul merge cu {0}"
+"STATE_LIMIT",", permis {0}"
+"SPEED_INFO_SIGNS","Viteze ca pe indicatoare: indicatoarele de viteză din joc arată jumătate din viteza reală a vehiculelor. AVO arată toate vitezele la scara indicatoarelor.
+
+Exemplu: pe un drum cu indicator de {0}, mașinile merg în joc până la {1}. Un camion afișat cu {2} merge până la {3}.
+
+Pagina de opțiuni: „Viteze ca pe indicatoare”."
+"SPEED_INFO_GAME","Vitezele sunt valorile proprii ale jocului. Indicatoarele de viteză din joc arată jumătate din ele.
+
+Exemplu: pe un drum cu indicator de {0}, mașinile merg în joc până la {1}.
+
+Pentru a vedea vitezele ca pe indicatoare, bifează „Viteze ca pe indicatoare” în pagina de opțiuni."
 "STATE_PARKED","Vehicul parcat"
 "STATE_STOPPED","Vehicul oprit"
 "IN_CITY","În oraș: {0} în mers, {1} parcate"
@@ -62,6 +73,7 @@
 "STATUS_CITY_ON","Acest oraș are acum valori proprii, pornind de la o copie a valorilor pentru toate orașele. Ele se păstrează când salvezi orașul."
 "STATUS_CITY_OFF","Acest oraș folosește din nou valorile pentru toate orașele."
 "STATUS_DELETED","Fișier șters."
+"STATUS_SPEED_HIGH","Viteza introdusă este de peste 1,5 ori valoarea jocului. Citește „i” de lângă viteză."
 "GROUP_DRIVING","Rulare"
 "GROUP_PROPERTIES","Proprietăți"
 "GROUP_SUSPENSION","Suspensie"
@@ -248,6 +260,10 @@ Nebifat: fereastra AVO își păstrează dimensiunea."
 Nebifat: se deschide fereastra mare cu toate valorile."
 "OPTION_CATEGORIES_ALPHABETICAL_DESC","Bifat: Sortează alfabetic lista de categorii din fereastra AVO.
 Nebifat: ordinea din AVO pentru Cities: Skylines (cetățeni, industrii, servicii ale orașului, transport public, marfă lângă pasageri)."
+"OPTION_SPEEDS_AS_ON_SIGNS","Viteze ca pe indicatoare"
+"OPTION_SPEEDS_AS_ON_SIGNS_DESC","Bifat: AVO arată toate vitezele la scara indicatoarelor de viteză din joc. Indicatoarele arată jumătate din viteza vehiculelor: pe un drum cu indicator de 40 km/h, mașinile merg până la 80 km/h.
+Nebifat: valorile proprii ale jocului.
+Se schimbă doar afișarea, valorile salvate rămân aceleași."
 "OPTION_VALUES_GROUP","Copie de rezervă automată"
 "OPTION_MODS_GROUP","Vehicule din moduri"
 "OPTION_LOG_GROUP","Jurnal"

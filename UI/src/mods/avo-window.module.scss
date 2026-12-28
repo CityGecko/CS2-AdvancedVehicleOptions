@@ -361,6 +361,9 @@ $line: rgba(255, 255, 255, 0.1);
 
 // Wider for long units in other languages ("Arbeitseinheiten").
 .unit {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
     flex: none;
     min-width: 80rem;
     white-space: nowrap;
@@ -620,6 +623,30 @@ $line: rgba(255, 255, 255, 0.1);
     min-width: 86rem;
     margin-left: 8rem;
     white-space: nowrap;
+}
+
+// Note in the status line (typed speed very high): blue, the value is set.
+.statusInfo {
+    color: $accent;
+}
+
+// Small round "i" next to the max speed field; the tooltip explains the scale of the speed signs.
+.speedInfo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: 16rem;
+    height: 16rem;
+    margin-left: 6rem;
+    border-radius: 50%;
+    border: 1.5rem solid $accent;
+    color: $accent;
+    font-size: 12rem;
+    font-weight: bold;
+    line-height: 16rem;
+    text-align: center;
+    opacity: 1;
 }
 
 // ---------------------------------------------------------------- info panel

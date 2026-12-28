@@ -9,6 +9,17 @@
 "LOCATE_POS","{0} van {1}"
 "LOCATE","Volgende in de stad tonen"
 "STATE_DRIVING","Voertuig rijdt met {0}"
+"STATE_LIMIT",", toegestaan {0}"
+"SPEED_INFO_SIGNS","Snelheden zoals op de borden: de snelheidsborden van het spel tonen de helft van de snelheid die voertuigen echt rijden. AVO toont alle snelheden op de schaal van de borden.
+
+Voorbeeld: op een weg met bord {0} rijden auto's in het spel tot {1}. Een vrachtwagen getoond met {2} rijdt tot {3}.
+
+Optiepagina: ""Snelheden zoals op de borden""."
+"SPEED_INFO_GAME","De snelheden zijn de eigen waarden van het spel. De snelheidsborden van het spel tonen de helft ervan.
+
+Voorbeeld: op een weg met bord {0} rijden auto's in het spel tot {1}.
+
+Om de snelheden zoals op de borden te zien, vink ""Snelheden zoals op de borden"" aan op de optiepagina."
 "STATE_PARKED","Voertuig geparkeerd"
 "STATE_STOPPED","Voertuig staat stil"
 "IN_CITY","In de stad: {0} rijdend, {1} geparkeerd"
@@ -62,6 +73,7 @@
 "STATUS_CITY_ON","Deze stad heeft nu eigen waarden, te beginnen met een kopie van de waarden voor alle steden. Ze worden bewaard wanneer je de stad opslaat."
 "STATUS_CITY_OFF","Deze stad gebruikt weer de waarden voor alle steden."
 "STATUS_DELETED","Bestand verwijderd."
+"STATUS_SPEED_HIGH","De ingevoerde snelheid is meer dan 1,5 keer de waarde van het spel. Lees de ""i"" naast de snelheid."
 "GROUP_DRIVING","Rijden"
 "GROUP_PROPERTIES","Eigenschappen"
 "GROUP_SUSPENSION","Vering"
@@ -248,6 +260,10 @@ Niet aangevinkt: het AVO-venster behoudt zijn grootte."
 Niet aangevinkt: het grote venster met alle waarden opent."
 "OPTION_CATEGORIES_ALPHABETICAL_DESC","Aangevinkt: Sorteert de categorieënlijst van het AVO-venster alfabetisch op naam.
 Niet aangevinkt: de volgorde van AVO voor Cities: Skylines (burgers, industrie, stadsdiensten, openbaar vervoer, vracht naast passagiersvervoer)."
+"OPTION_SPEEDS_AS_ON_SIGNS","Snelheden zoals op de borden"
+"OPTION_SPEEDS_AS_ON_SIGNS_DESC","Aangevinkt: AVO toont alle snelheden op de schaal van de snelheidsborden van het spel. De borden tonen de helft van de snelheid die voertuigen rijden: op een weg met bord 40 km/h rijden auto's tot 80 km/h.
+Niet aangevinkt: de eigen waarden van het spel.
+Alleen de weergave verandert, de opgeslagen waarden blijven gelijk."
 "OPTION_VALUES_GROUP","Automatische back-up"
 "OPTION_MODS_GROUP","Voertuigen uit mods"
 "OPTION_LOG_GROUP","Logboek"

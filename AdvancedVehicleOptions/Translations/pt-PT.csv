@@ -9,6 +9,17 @@
 "LOCATE_POS","{0} de {1}"
 "LOCATE","Mostrar o próximo na cidade"
 "STATE_DRIVING","Veículo circulando a {0}"
+"STATE_LIMIT",", permitido {0}"
+"SPEED_INFO_SIGNS","Velocidades como nos sinais: os sinais de velocidade do jogo mostram metade da velocidade real dos veículos. O AVO mostra todas as velocidades na escala dos sinais.
+
+Exemplo: numa estrada sinalizada a {0}, os carros andam até {1} no jogo. Um camião mostrado com {2} anda até {3}.
+
+Página de opções: ""Velocidades como nos sinais""."
+"SPEED_INFO_GAME","As velocidades são os valores próprios do jogo. Os sinais de velocidade do jogo mostram metade deles.
+
+Exemplo: numa estrada sinalizada a {0}, os carros andam até {1} no jogo.
+
+Para ver as velocidades como nos sinais, marque ""Velocidades como nos sinais"" na página de opções."
 "STATE_PARKED","Veículo estacionado"
 "STATE_STOPPED","Veículo parado"
 "IN_CITY","Na cidade: {0} em circulação, {1} estacionados"
@@ -62,6 +73,7 @@
 "STATUS_CITY_ON","Esta cidade tem agora valores próprios, que começam como cópia dos valores para todas as cidades. São guardados quando a cidade é salva."
 "STATUS_CITY_OFF","Esta cidade usa novamente os valores para todas as cidades."
 "STATUS_DELETED","Arquivo excluído."
+"STATUS_SPEED_HIGH","A velocidade introduzida é mais de 1,5 vezes o valor do jogo. Leia o ""i"" ao lado da velocidade."
 "GROUP_DRIVING","Condução"
 "GROUP_PROPERTIES","Propriedades"
 "GROUP_SUSPENSION","Suspensão"
@@ -248,6 +260,10 @@ Desmarcado: a janela do AVO mantém o seu tamanho."
 Desmarcado: abre a janela grande com todos os valores."
 "OPTION_CATEGORIES_ALPHABETICAL_DESC","Marcado: Ordena alfabeticamente a lista de categorias da janela do AVO.
 Desmarcado: a ordem do AVO para Cities: Skylines (cidadãos, indústrias, serviços da cidade, transporte público, carga ao lado de passageiros)."
+"OPTION_SPEEDS_AS_ON_SIGNS","Velocidades como nos sinais"
+"OPTION_SPEEDS_AS_ON_SIGNS_DESC","Marcado: o AVO mostra todas as velocidades na escala dos sinais de velocidade do jogo. Os sinais mostram metade da velocidade dos veículos: numa estrada sinalizada a 40 km/h, os carros andam até 80 km/h.
+Desmarcado: os valores próprios do jogo.
+Só muda a apresentação, os valores guardados ficam iguais."
 "OPTION_VALUES_GROUP","Backup automático"
 "OPTION_MODS_GROUP","Veículos de mods"
 "OPTION_LOG_GROUP","Log"

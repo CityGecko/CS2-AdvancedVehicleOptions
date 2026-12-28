@@ -9,6 +9,17 @@
 "LOCATE_POS","{0} di {1}"
 "LOCATE","Mostra il prossimo in città"
 "STATE_DRIVING","Veicolo in marcia a {0}"
+"STATE_LIMIT",", consentito {0}"
+"SPEED_INFO_SIGNS","Velocità come sui cartelli: i cartelli di limite del gioco indicano la metà della velocità reale dei veicoli. AVO mostra tutte le velocità nella scala dei cartelli.
+
+Esempio: su una strada con cartello {0} le auto vanno fino a {1} nel gioco. Un camion mostrato a {2} va fino a {3}.
+
+Pagina delle opzioni: ""Velocità come sui cartelli""."
+"SPEED_INFO_GAME","Le velocità sono i valori propri del gioco. I cartelli di limite del gioco ne indicano la metà.
+
+Esempio: su una strada con cartello {0} le auto vanno fino a {1} nel gioco.
+
+Per vedere le velocità come sui cartelli, seleziona ""Velocità come sui cartelli"" nella pagina delle opzioni."
 "STATE_PARKED","Veicolo parcheggiato"
 "STATE_STOPPED","Veicolo fermo"
 "IN_CITY","In città: {0} in marcia, {1} parcheggiati"
@@ -62,6 +73,7 @@
 "STATUS_CITY_ON","Questa città ora ha valori propri, che partono come copia dei valori per tutte le città. Vengono salvati quando salvi la città."
 "STATUS_CITY_OFF","Questa città usa di nuovo i valori per tutte le città."
 "STATUS_DELETED","File eliminato."
+"STATUS_SPEED_HIGH","La velocità inserita supera di 1,5 volte il valore del gioco. Leggi la ""i"" accanto alla velocità."
 "GROUP_DRIVING","Guida"
 "GROUP_PROPERTIES","Proprietà"
 "GROUP_SUSPENSION","Sospensioni"
@@ -248,6 +260,10 @@ Non selezionato: la finestra AVO mantiene le sue dimensioni."
 Non selezionato: si apre la finestra grande con tutti i valori."
 "OPTION_CATEGORIES_ALPHABETICAL_DESC","Selezionato: Ordina alfabeticamente l'elenco delle categorie della finestra AVO.
 Non selezionato: l'ordine di AVO per Cities: Skylines (cittadini, industrie, servizi cittadini, trasporto pubblico, merci accanto ai passeggeri)."
+"OPTION_SPEEDS_AS_ON_SIGNS","Velocità come sui cartelli"
+"OPTION_SPEEDS_AS_ON_SIGNS_DESC","Selezionato: AVO mostra tutte le velocità nella scala dei cartelli di limite del gioco. I cartelli indicano la metà della velocità dei veicoli: su una strada con cartello 40 km/h le auto vanno fino a 80 km/h.
+Non selezionato: i valori propri del gioco.
+Cambia solo la visualizzazione, i valori salvati restano uguali."
 "OPTION_VALUES_GROUP","Backup automatico"
 "OPTION_MODS_GROUP","Veicoli delle mod"
 "OPTION_LOG_GROUP","Log"

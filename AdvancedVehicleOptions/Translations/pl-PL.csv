@@ -9,6 +9,17 @@
 "LOCATE_POS","{0} z {1}"
 "LOCATE","Pokaż następny w mieście"
 "STATE_DRIVING","Pojazd jedzie {0}"
+"STATE_LIMIT",", dozwolone {0}"
+"SPEED_INFO_SIGNS","Prędkości jak na znakach: znaki ograniczenia prędkości w grze pokazują połowę prędkości, z jaką pojazdy naprawdę jeżdżą. AVO pokazuje wszystkie prędkości w skali znaków.
+
+Przykład: na drodze ze znakiem {0} samochody jeżdżą w grze do {1}. Ciężarówka pokazana z {2} jeździ do {3}.
+
+Strona opcji: „Prędkości jak na znakach”."
+"SPEED_INFO_GAME","Prędkości to własne wartości gry. Znaki ograniczenia prędkości w grze pokazują ich połowę.
+
+Przykład: na drodze ze znakiem {0} samochody jeżdżą w grze do {1}.
+
+Aby widzieć prędkości jak na znakach, zaznacz „Prędkości jak na znakach” na stronie opcji."
 "STATE_PARKED","Pojazd zaparkowany"
 "STATE_STOPPED","Pojazd stoi"
 "IN_CITY","W mieście: jadące {0}, zaparkowane {1}"
@@ -62,6 +73,7 @@
 "STATUS_CITY_ON","To miasto ma teraz własne wartości, na początek skopiowane z wartości dla wszystkich miast. Zapisują się wraz z zapisem miasta."
 "STATUS_CITY_OFF","To miasto znów używa wartości dla wszystkich miast."
 "STATUS_DELETED","Plik usunięty."
+"STATUS_SPEED_HIGH","Wpisana prędkość jest ponad 1,5 raza wyższa niż wartość gry. Przeczytaj „i” obok prędkości."
 "GROUP_DRIVING","Jazda"
 "GROUP_PROPERTIES","Właściwości"
 "GROUP_SUSPENSION","Zawieszenie"
@@ -248,6 +260,10 @@ Niezaznaczone: okno AVO zachowuje swój rozmiar."
 Niezaznaczone: otwiera się duże okno ze wszystkimi wartościami."
 "OPTION_CATEGORIES_ALPHABETICAL_DESC","Zaznaczone: Sortuje listę kategorii w oknie AVO alfabetycznie według nazwy.
 Niezaznaczone: kolejność z AVO dla Cities: Skylines (mieszkańcy, przemysł, służby miejskie, transport publiczny, towary obok pasażerów)."
+"OPTION_SPEEDS_AS_ON_SIGNS","Prędkości jak na znakach"
+"OPTION_SPEEDS_AS_ON_SIGNS_DESC","Zaznaczone: AVO pokazuje wszystkie prędkości w skali znaków ograniczenia prędkości z gry. Znaki pokazują połowę prędkości, z jaką jeżdżą pojazdy: na drodze ze znakiem 40 km/h samochody jeżdżą do 80 km/h.
+Niezaznaczone: własne wartości gry.
+Zmienia się tylko wyświetlanie, zapisane wartości pozostają takie same."
 "OPTION_VALUES_GROUP","Automatyczna kopia zapasowa"
 "OPTION_MODS_GROUP","Pojazdy z modów"
 "OPTION_LOG_GROUP","Dziennik"

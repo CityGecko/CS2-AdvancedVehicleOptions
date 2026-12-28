@@ -5,6 +5,7 @@ As of 19 December 2026, game version 1.7.0f1. Real-world references and sources 
 
 ## How the game uses the values (decompiled code)
 - Speeds are real m/s, shown as km/h; acceleration and braking are m/s². No conversion as in Cities: Skylines is needed.
+- But the speed signs show half of the speed limit of a lane: signed 40 km/h = 80 km/h for the vehicles (also on tracks).
 - Acceleration drops with speed: `acceleration * InverseSmoothStep(maxSpeed, 0, speed)`, i.e. full at 0, half at half the
   maximum speed, 0 at the maximum (`VehicleUtils.CalculateSpeedRange`). The set value is the starting acceleration.
 - Braking is the planned braking (stops, bends, distance): `v² / (2 * braking)`.
@@ -19,7 +20,10 @@ so "moderate" there left them alone. Here one level changes speed, acceleration 
 braking than everyday driving to limit the cost for the traffic flow.
 
 ## Values (km/h, m/s², m/s²)
-The maximum speed is used as it is. Acceleration and braking of road vehicles are set half way between the game's value and
+The maximum speed is meant as on the speed signs: AVO stores twice the value (since 1.1.0). The game's signs show half
+the speed vehicles may drive (EU_Speedlimit40 = 80 km/h, Small Road 80, Highway 200-240; proven in the log on 28 December
+2026), so a truck at 90 drives like a real truck on a road signed 90. Up to 1.0.0 the table values were stored as they are,
+which made every vehicle half as fast as its real counterpart compared with the signs. Acceleration and braking of road vehicles are set half way between the game's value and
 the one in the table: geometric mean, in steps of 0.5 (car 8 -> 5.5 instead of 3.5). Rail vehicles and ships get the full values.
 
 | Kind | Speed | Acceleration | Braking |

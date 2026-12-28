@@ -9,6 +9,17 @@
 "LOCATE_POS","{0} / {1}"
 "LOCATE","Következő a városban"
 "STATE_DRIVING","A jármű halad: {0}"
+"STATE_LIMIT",", megengedett: {0}"
+"SPEED_INFO_SIGNS","Sebességek, mint a táblákon: a játék sebességkorlátozó táblái a járművek valódi sebességének felét mutatják. Az AVO minden sebességet a táblák léptékében mutat.
+
+Példa: egy {0}-s táblájú úton az autók a játékban akár {1}-val mennek. Egy {2}-val mutatott teherautó akár {3}-val megy.
+
+Beállítások oldal: „Sebességek, mint a táblákon”."
+"SPEED_INFO_GAME","A sebességek a játék saját értékei. A játék sebességkorlátozó táblái ezek felét mutatják.
+
+Példa: egy {0}-s táblájú úton az autók a játékban akár {1}-val mennek.
+
+Ha a sebességeket a táblák szerint szeretnéd látni, jelöld be a beállítások oldalon: „Sebességek, mint a táblákon”."
 "STATE_PARKED","A jármű parkol"
 "STATE_STOPPED","A jármű áll"
 "IN_CITY","A városban: {0} halad, {1} parkol"
@@ -62,6 +73,7 @@
 "STATUS_CITY_ON","Ennek a városnak mostantól saját értékei vannak, kezdetben a minden városra érvényes értékek másolatai. A város mentésekor tárolódnak."
 "STATUS_CITY_OFF","Ez a város ismét a minden városra érvényes értékeket használja."
 "STATUS_DELETED","Fájl törölve."
+"STATUS_SPEED_HIGH","A megadott sebesség több mint 1,5-szerese a játék értékének. Olvasd el a sebesség melletti „i”-t."
 "GROUP_DRIVING","Haladás"
 "GROUP_PROPERTIES","Tulajdonságok"
 "GROUP_SUSPENSION","Rugózás"
@@ -248,6 +260,10 @@ Nincs bejelölve: az AVO-ablak megtartja a méretét."
 Nincs bejelölve: a nagy ablak nyílik meg az összes értékkel."
 "OPTION_CATEGORIES_ALPHABETICAL_DESC","Bejelölve: Név szerint betűrendbe rakja az AVO-ablak kategórialistáját.
 Nincs bejelölve: a Cities: Skylines AVO-jának sorrendje (lakosok, ipar, városi szolgálatok, tömegközlekedés, teher a személyszállítás mellett)."
+"OPTION_SPEEDS_AS_ON_SIGNS","Sebességek, mint a táblákon"
+"OPTION_SPEEDS_AS_ON_SIGNS_DESC","Bejelölve: Az AVO minden sebességet a játék sebességkorlátozó tábláinak léptékében mutat. A táblák a járművek sebességének felét mutatják: egy 40 km/h-s táblájú úton az autók akár 80 km/h-val mennek.
+Nincs bejelölve: a játék saját értékei.
+Csak a megjelenítés változik, a mentett értékek ugyanazok maradnak."
 "OPTION_VALUES_GROUP","Automatikus mentés"
 "OPTION_MODS_GROUP","Modok járművei"
 "OPTION_LOG_GROUP","Napló"

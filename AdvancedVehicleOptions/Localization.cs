@@ -66,6 +66,8 @@ namespace AdvancedVehicleOptions
                 ["OPTION_INFO_PANEL_ON_LOCATE_DESC"] = new[] { s.GetOptionDescLocaleID(nameof(Setting.InfoPanelOnLocate)) },
                 ["OPTION_MINIMIZE_ON_LOCATE"] = new[] { s.GetOptionLabelLocaleID(nameof(Setting.MinimizeOnLocate)) },
                 ["OPTION_MINIMIZE_ON_LOCATE_DESC"] = new[] { s.GetOptionDescLocaleID(nameof(Setting.MinimizeOnLocate)) },
+                ["OPTION_SPEEDS_AS_ON_SIGNS"] = new[] { s.GetOptionLabelLocaleID(nameof(Setting.SpeedsAsOnSigns)) },
+                ["OPTION_SPEEDS_AS_ON_SIGNS_DESC"] = new[] { s.GetOptionDescLocaleID(nameof(Setting.SpeedsAsOnSigns)) },
                 ["OPTION_MINIMIZE_ON_SHOW"] = new[] { s.GetOptionLabelLocaleID(nameof(Setting.MinimizeOnShow)) },
                 ["OPTION_MINIMIZE_ON_SHOW_DESC"] = new[] { s.GetOptionDescLocaleID(nameof(Setting.MinimizeOnShow)) },
                 ["OPTION_CATEGORIES_ALPHABETICAL_DESC"] = new[] { s.GetOptionDescLocaleID(nameof(Setting.CategoriesAlphabetical)) },

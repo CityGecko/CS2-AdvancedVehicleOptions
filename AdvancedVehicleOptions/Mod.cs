@@ -63,6 +63,8 @@ namespace AdvancedVehicleOptions
 
             // Development tool: traffic flow in the log, to compare vehicle values.
             updateSystem.UpdateAt<Systems.TrafficMeterSystem>(SystemUpdatePhase.MainLoop);
+            // Diagnosis: speed limits of the lanes compared with their roads, written to the log after loading a city.
+            updateSystem.UpdateAt<Systems.LaneSpeedCheckSystem>(SystemUpdatePhase.MainLoop);
 
             // Phase 3: the AVO window (UI module in /UI).
             updateSystem.UpdateAt<Systems.VehicleUISystem>(SystemUpdatePhase.UIUpdate);

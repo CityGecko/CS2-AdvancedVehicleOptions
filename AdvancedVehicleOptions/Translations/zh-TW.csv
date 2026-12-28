@@ -9,6 +9,17 @@
 "LOCATE_POS","{0} / {1}"
 "LOCATE","顯示城市中的下一輛"
 "STATE_DRIVING","車輛行駛中，{0}"
+"STATE_LIMIT","，允許 {0}"
+"SPEED_INFO_SIGNS","速度與標誌一致：遊戲的速限標誌顯示的是車輛實際行駛速度的一半。AVO 依標誌的比例顯示所有速度。
+
+範例：在標誌為 {0} 的道路上，遊戲中的汽車最高可達 {1}。顯示為 {2} 的卡車最高可達 {3}。
+
+選項頁面：「速度與標誌一致」。"
+"SPEED_INFO_GAME","速度為遊戲本身的數值。遊戲的速限標誌顯示的是其一半。
+
+範例：在標誌為 {0} 的道路上，遊戲中的汽車最高可達 {1}。
+
+如需依標誌顯示速度，請在選項頁面勾選「速度與標誌一致」。"
 "STATE_PARKED","車輛已停放"
 "STATE_STOPPED","車輛已停下"
 "IN_CITY","城市中：行駛 {0} 輛，停放 {1} 輛"
@@ -62,6 +73,7 @@
 "STATUS_CITY_ON","此城市現在有自己的數值，最初是所有城市通用數值的副本。儲存城市時會一併儲存。"
 "STATUS_CITY_OFF","此城市重新使用所有城市通用的數值。"
 "STATUS_DELETED","檔案已刪除。"
+"STATUS_SPEED_HIGH","輸入的速度超過遊戲數值的 1.5 倍。請閱讀速度旁邊的「i」。"
 "GROUP_DRIVING","行駛"
 "GROUP_PROPERTIES","屬性"
 "GROUP_SUSPENSION","懸吊"
@@ -248,6 +260,10 @@
 不勾選：開啟包含所有數值的大視窗。"
 "OPTION_CATEGORIES_ALPHABETICAL_DESC","勾選：依名稱的字母順序排列 AVO 視窗的類別清單。
 不勾選：使用 Cities: Skylines 版 AVO 的順序（市民、工業、城市服務、大眾運輸、貨運與客運相鄰）。"
+"OPTION_SPEEDS_AS_ON_SIGNS","速度與標誌一致"
+"OPTION_SPEEDS_AS_ON_SIGNS_DESC","勾選：AVO 依遊戲速限標誌的比例顯示所有速度。標誌顯示的是車輛行駛速度的一半：在標誌為 40 km/h 的道路上，汽車最高可達 80 km/h。
+不勾選：遊戲本身的數值。
+只改變顯示，儲存的數值保持不變。"
 "OPTION_VALUES_GROUP","自動備份"
 "OPTION_MODS_GROUP","模組車輛"
 "OPTION_LOG_GROUP","記錄"

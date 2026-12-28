@@ -9,6 +9,17 @@
 "LOCATE_POS","{0} of {1}","Position in a count, e.g. 3 of 65."
 "LOCATE","Show next in the city","Button: the camera jumps to the next vehicle of this type."
 "STATE_DRIVING","Vehicle driving at {0}","{0} = speed with unit, e.g. 50 km/h."
+"STATE_LIMIT",", allowed {0}","Speed limit of the lane the vehicle drives on, directly after ""Vehicle driving at {0}"" (no space added): starts with its own separator. {0} = speed with unit, e.g. 50 km/h."
+"SPEED_INFO_SIGNS","Speeds as on the signs: the speed signs of the game show half the speed vehicles really drive. AVO shows all speeds at the scale of the signs.
+
+Example: on a road signed {0}, cars drive up to {1} in the game. A truck shown with {2} drives up to {3}.
+
+Options page: ""Speeds as on the signs"".","Tooltip of the small ""i"" next to a speed, when speeds are shown as on the signs. A blank line starts a new paragraph. {0} = sign speed (40 km/h, 25 mph or 30 mph), {1} = the game's value of it, {2} = a truck as shown, {3} = its value in the game."
+"SPEED_INFO_GAME","Speeds are the game's own values. The speed signs of the game show half of them.
+
+Example: on a road signed {0}, cars drive up to {1} in the game.
+
+To see speeds as on the signs, tick ""Speeds as on the signs"" on the options page.","Tooltip of the small ""i"" next to a speed, when speeds are the game's own values. A blank line starts a new paragraph. {0} = sign speed (40 km/h, 25 mph or 30 mph), {1} = the game's value of it."
 "STATE_PARKED","Vehicle parked",""
 "STATE_STOPPED","Vehicle stopped",""
 "IN_CITY","In the city: {0} driving, {1} parked",""
@@ -62,6 +73,7 @@
 "STATUS_CITY_ON","This city now has its own values, starting as a copy of the values for all cities. They are stored when the city is saved.",""
 "STATUS_CITY_OFF","This city uses the values for all cities again.",""
 "STATUS_DELETED","File deleted.",""
+"STATUS_SPEED_HIGH","The typed speed is more than 1.5 times the game's value. Please read the ""i"" next to the speed.","Blue note in the status line after typing a maximum speed more than 1.5 times the game's value. The value is set anyway."
 "GROUP_DRIVING","Driving","Heading."
 "GROUP_PROPERTIES","Properties","Heading."
 "GROUP_SUSPENSION","Suspension","Heading."
@@ -248,6 +260,10 @@ Not ticked: the AVO window keeps its size.","Options page."
 Not ticked: the large window with all values opens.","Options page."
 "OPTION_CATEGORIES_ALPHABETICAL_DESC","Ticked: Sorts the category list of the AVO window alphabetically by name.
 Not ticked: the order of AVO for Cities: Skylines (citizens, industries, city services, public transport, cargo next to passenger transport).","Options page."
+"OPTION_SPEEDS_AS_ON_SIGNS","Speeds as on the signs","Options page."
+"OPTION_SPEEDS_AS_ON_SIGNS_DESC","Ticked: AVO shows all speeds at the scale of the game's speed signs. The signs show half the speed vehicles drive: on a road signed 40 km/h, cars drive up to 80 km/h.
+Not ticked: the game's own values.
+Only the display changes, the stored values stay the same.","Options page. Each line is a paragraph. The speed signs of the game show half the speed vehicles drive (EU sign 40 = 80 km/h in the game)."
 "OPTION_VALUES_GROUP","Automatic backup","Options page."
 "OPTION_MODS_GROUP","Vehicles from mods","Options page, heading."
 "OPTION_LOG_GROUP","Log","Options page."
